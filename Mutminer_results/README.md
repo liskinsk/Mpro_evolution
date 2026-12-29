@@ -1,8 +1,8 @@
-# Retained MutMiner examples
+# MutMiner examples
 
 Run the commands below from the `Mpro_evo_LSK_git` repository root. Each command creates a new timestamped folder. The names below refer to the three saved example folders.
 
-| Retained folder | What it contains |
+| Example output folder | What it contains |
 | --- | --- |
 | `Mutminer_run_ex_20261229_113427_625514` | The bundled 12-region MutMiner run. It read 2,001 input records and wrote 1,994 records to `filtered_proteins.fasta`, along with the mutation-set TSVs, error log, and timing file. |
 | `Mpro_and_sub_ex_20261229_135906_832649` | A partial Mpro-only analysis with synonymous annotations. The original run stopped before writing its summary. The 25 retained TSVs contain 1,610 rows and have no substrate columns. |
