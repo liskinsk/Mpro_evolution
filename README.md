@@ -37,11 +37,11 @@ Run the command below from the repository directory after completing setup.
   --input_fasta ".\example_2000_rdm_seqs.fasta" `
   --reference_fasta ".\reference_sequences.fasta" `
   --coordinates ".\Mpro_substrate_coordinates.txt" `
-  --output_dir ".\results\mutminer_example" `
+  --output_dir ".\Mutminer_results" `
   --batch_size 500
 ```
 
-On the first run, MutMiner creates `example_2000_rdm_seqs.fasta.fai` beside the input FASTA if it is missing. It writes results to `results/mutminer_example`. A batch size of 500 avoids the exact-multiple issue for this example. For your own analysis, replace the three input paths and use a fresh output directory.
+On the first run, MutMiner creates `example_2000_rdm_seqs.fasta.fai` beside the input FASTA if it is missing. It writes results to `Mutminer_results`, which is also the default when you omit `--output_dir`. A batch size of 500 avoids the exact-multiple issue for this example. For your own analysis, replace the three input paths and use a fresh output directory.
 
 | Option | Behavior |
 | --- | --- |

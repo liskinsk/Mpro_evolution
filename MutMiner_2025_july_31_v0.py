@@ -21,7 +21,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="Extract and analyze Mpro protein sequences with multiprocessing.")
     parser.add_argument("--input_fasta", required=True, help="Path to genome .fasta (requires .fai)")
     parser.add_argument("--reference_fasta", required=True, help="Path to reference Mpro protein sequence (FASTA)")
-    parser.add_argument("--output_dir", required=True, help="Directory to write output files")
+    parser.add_argument("--output_dir", default="Mutminer_results", help="Directory to write output files (default: Mutminer_results)")
     parser.add_argument('--coordinates', required=True, help='')
     parser.add_argument("--batch_size", type=int, default=100000, help="Number of sequences per batch (default=100000)")
     parser.add_argument("--resume_from", type=int, default=0, help="Batch index to resume from (default=0, meaning start from beginning)")
@@ -250,14 +250,12 @@ def main():
     fasta_out = os.path.join(args.output_dir, "filtered_proteins.fasta")
     log_out = os.path.join(args.output_dir, ERROR_LOG)
     #subs_out = os.path.join(args.output_dir, "substitution_counts.tsv")
-    co_evo = os.path.join(args.output_dir, "co_evo.tsv")
     #muts_out = os.path.join(args.output_dir, "unique_mutation_sets.tsv")
     times_out = os.path.join(args.output_dir, 'times_output.txt')
     # Only clear output files if starting from batch 0
     if args.resume_from == 0:
         open(fasta_out, "w").close()
         open(log_out, "w").close()
-        open(co_evo, 'w').close
 
     
     master_sub_counter = SeqCounter(num_of_sites)
@@ -340,7 +338,6 @@ def main():
         start_time_write = time.perf_counter()
         
         write_outputs(seq_instance_list, fasta_out)
-        #write_outputs_coEvo(seq_instance_list, co_evo)
         write_error_log(errors, log_out)
         
         stop_time_write = time.perf_counter()
