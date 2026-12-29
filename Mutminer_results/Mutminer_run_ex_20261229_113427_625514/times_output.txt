@@ -1,0 +1,5 @@
+it took 0.0450 sec of start up time
+it took on avg 0.1363 sec to read
+it took on avg 2.5956 sec to process
+it took on avg 0.0214 sec to process
+it took 0.0229 sec to finish the end

@@ -1,0 +1,11 @@
+FASTA records read: 1994
+Records matched to metadata: 1731
+Malformed records skipped: 0
+Records skipped above the substitution limit: 36
+Records skipped without Mpro: 0
+Records skipped without requested cleavage site: 0
+Records skipped without metadata: 227
+Records skipped for bad Mpro quality: 99
+Written records with a bad cleavage-site flag: 5
+Records written: 1632
+Profile TSVs written: 64
