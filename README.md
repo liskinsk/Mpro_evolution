@@ -41,13 +41,13 @@ Run the command below from the repository directory after completing setup.
   --batch_size 500
 ```
 
-On the first run, MutMiner creates `example_2000_rdm_seqs.fasta.fai` beside the input FASTA if it is missing. It writes results to `Mutminer_results`, which is also the default when you omit `--output_dir`. A batch size of 500 avoids the exact-multiple issue for this example. For your own analysis, replace the three input paths and use a fresh output directory.
+On the first run, MutMiner creates `example_2000_rdm_seqs.fasta.fai` beside the input FASTA if it is missing. Each fresh run writes to its own timestamped folder, such as `Mutminer_results/run_20261229_113124_123456`. The default parent is `Mutminer_results` when you omit `--output_dir`. A batch size of 500 avoids the exact-multiple issue for this example. For your own analysis, replace the three input paths and optionally choose a different parent directory with `--output_dir`.
 
 | Option | Behavior |
 | --- | --- |
 | `--batch_size` | Records per batch. Defaults to 100,000. Use a smaller positive value for a low-memory run. |
 | `--search_width` | Additional search window on each side, measured in codons. Defaults to 200. |
-| `--resume_from` | Zero-based batch index. Defaults to 0. Use the same FASTA order and batch size when resuming. |
+| `--resume_from` | Zero-based batch index. Defaults to 0. Set `--output_dir` to the exact run folder you want to resume and use the same FASTA order and batch size. |
 | `--is_only_one_protein True` | Suppresses the quality-filtered pairwise TSV. Leave the option off to use its default behavior. |
 
 The current version accepts `--mut_sets` and `--co_mut_ref` but does not use them in the active analysis. Omit them.
@@ -68,4 +68,4 @@ The current version accepts `--mut_sets` and `--co_mut_ref` but does not use the
 
 Review the error log and compare the output record count with the input count. This version unconditionally removes the last slot of the final batch. If the input count is an exact multiple of the batch size, the last input record can be dropped. Choose a batch size that does not evenly divide the number of records.
 
-Resuming appends sequence records and logged errors, but the summary counters start fresh. The rewritten summary TSVs therefore cover the resumed batches only. Run from batch 0 in a fresh output directory when you need aggregate counts for the entire input.
+Resuming appends sequence records and logged errors, but the summary counters start fresh. The rewritten summary TSVs therefore cover the resumed batches only. Run from batch 0 when you need aggregate counts for the entire input.

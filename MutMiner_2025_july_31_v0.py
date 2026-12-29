@@ -5,6 +5,7 @@ from sequences import Sequence, SeqCounter
 from pyfaidx import Fasta, Faidx
 from Bio.Seq import Seq
 from Bio import SeqIO, BiopythonWarning
+from datetime import datetime
 from multiprocessing import Pool
 from tqdm import tqdm
 import time, re, argparse, os, warnings
@@ -21,7 +22,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="Extract and analyze Mpro protein sequences with multiprocessing.")
     parser.add_argument("--input_fasta", required=True, help="Path to genome .fasta (requires .fai)")
     parser.add_argument("--reference_fasta", required=True, help="Path to reference Mpro protein sequence (FASTA)")
-    parser.add_argument("--output_dir", default="Mutminer_results", help="Directory to write output files (default: Mutminer_results)")
+    parser.add_argument("--output_dir", default="Mutminer_results", help="Parent directory for a fresh run, or existing run directory when resuming (default parent: Mutminer_results)")
     parser.add_argument('--coordinates', required=True, help='')
     parser.add_argument("--batch_size", type=int, default=100000, help="Number of sequences per batch (default=100000)")
     parser.add_argument("--resume_from", type=int, default=0, help="Batch index to resume from (default=0, meaning start from beginning)")
@@ -225,7 +226,12 @@ def parse_coordinates_file(path):
 def main():
     start_time_setup = time.perf_counter() 
     args = parse_args()
-    os.makedirs(args.output_dir, exist_ok=True)
+    if args.resume_from == 0:
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+        args.output_dir = os.path.join(args.output_dir, f"run_{timestamp}")
+        os.makedirs(args.output_dir)
+    elif not os.path.isfile(os.path.join(args.output_dir, "filtered_proteins.fasta")):
+        raise ValueError("--output_dir must point to an existing run directory when resuming.")
 
     fasta = ensure_fai_exists(args.input_fasta)
     ref_records = list(SeqIO.parse(args.reference_fasta, "fasta"))
