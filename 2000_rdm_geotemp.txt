@@ -1,0 +1,1773 @@
+NC_045512.2|China|China|2019-12
+OV695520.1|United Kingdom|United Kingdom:England|2022-01-04
+OV304993.1|United Kingdom|United Kingdom:England|2021-11-29
+OR325845.1|France|France|2022-07
+OX339875.1|United Kingdom|United Kingdom:England|2022-09-07
+OV556408.1|United Kingdom|United Kingdom:Scotland|2022-01-06
+OV650397.1|United Kingdom|United Kingdom:England|2021-12-28
+ON251453.1|USA|USA: Florida|2022-04-03
+OU571666.1|Switzerland|Switzerland:BE|2021-07-19
+ON431098.1|France|France|2021-10-27
+OX853288.1|United Kingdom|United Kingdom:England|2021-10-11
+OX340777.1|United Kingdom|United Kingdom:England|2022-09-10
+OX471911.1|United Kingdom|United Kingdom:England|2020-04-04
+OV142193.1|Switzerland|Switzerland:BS|2021-11-18
+OM961952.1|USA|USA: California|2022-02-18
+OQ108422.1|USA|USA|2022-12-12
+OQ356551.1|USA|USA: Pennsylvania|2023-01-12
+OV755617.1|United Kingdom|United Kingdom:England|2022-01-18
+OY520145.1|United Kingdom|United Kingdom:Wales|2022-02-24
+OL507532.1|USA|USA: Pennsylvania|2021-11-04
+OP731671.1|USA|USA: Alabama|2022-09-29
+OM151043.1|USA|USA: North Carolina|2021-12-08
+ON337117.1|USA|USA: California|2022-04-12
+OV027978.1|United Kingdom|United Kingdom:England|2021-10-27
+OU603591.1|United Kingdom|United Kingdom:England|2021-08-18
+OY448152.1|United Kingdom|United Kingdom:England|2021-11-29
+OR872917.1|USA|USA|2023-10-20
+OM722321.1|USA|USA: Minnesota|2022-01-29
+OK554679.1|USA|USA|2021-08-12
+OW124790.1|Slovakia|Slovakia|2022-02-25
+OW303998.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-01-05
+OV340539.1|Germany|Germany:Europe/Germany/Bavaria|2021-09-11
+OU546048.1|United Kingdom|United Kingdom:England|2021-08-10
+OY454654.1|United Kingdom|United Kingdom:Wales|2021-12-14
+OM066930.1|USA|USA: KS|2021-11-19
+OY487822.1|United Kingdom|United Kingdom:England|2022-01-05
+OU606642.1|United Kingdom|United Kingdom:England|2021-08-14
+ON901079.1|USA|USA|2022-06-03
+OR607828.1|USA|USA|2023-09-12
+OU823420.1|United Kingdom|United Kingdom:England|2021-09-28
+OK603690.1|USA|USA: California|2021-09-21
+OX924785.1|United Kingdom|United Kingdom:England|2022-03-21
+ON347942.1|USA|USA: Texas|2022-04-11
+OX796643.1|United Kingdom|United Kingdom:England|2020
+OK470169.1|USA|USA: California|2021-10-01
+OW287280.1|United Kingdom|United Kingdom:England|2022-03-17
+OM127248.1|USA|USA: Washington|2021-11-23
+OX184602.1|Denmark|Denmark:Syddanmark|2022-04-26
+OL354037.1|USA|USA|2021-09-13
+ON383775.1|USA|USA: New York City, NY|2021-12-27
+OQ058662.1|USA|USA: New York|2022-11-28
+OM298662.1|USA|USA: Florida|2021-12-29
+PV142773.1|USA|USA: Iowa|2025-02-05
+OY183290.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-02-11
+ON676260.1|USA|USA: FL|2022-01-25
+ON158443.1|Mexico|Mexico|2021-06-21
+OU938323.1|Germany|Germany:Europe/Germany/Bavaria|2021-09-03
+OQ468098.1|USA|USA: Ohio|2023-02-06
+OX906937.1|United Kingdom|United Kingdom:England|2022-02-25
+MZ910218.1|USA|USA: Arizona|2020-11-12
+OW258985.1|United Kingdom|United Kingdom:England|2022-03-14
+PQ526768.1|USA|USA: North Dakota|2024-09-25
+OY978091.1|United Kingdom|United Kingdom:Scotland|2023-11-21
+OW553536.1|Denmark|Denmark:Syddanmark|2021-11-16
+OR316290.1|USA|USA|2021-10-15
+OZ230494.1|Denmark|Denmark:Nordjylland|2021-07-30
+OX837932.1|United Kingdom|United Kingdom:England|2022-12-13
+OU962758.1|United Kingdom|United Kingdom:Scotland|2021-09-21
+OX251145.1|United Kingdom|United Kingdom:England|2022-07-05
+OV263738.1|United Kingdom|United Kingdom:England|2021-11-22
+OW505697.1|United Kingdom|United Kingdom:England|2022-01-31
+OQ883017.1|USA|USA|2023-04-06
+OR609043.1|USA|USA|2023-08-12
+PP279628.1|USA|USA: Minnesota|2024-01-10
+OW245645.1|United Kingdom|United Kingdom:Scotland|2022-03-12
+OY955633.1|United Kingdom|United Kingdom:England|2021-06-27
+ON036761.1|USA|USA|2022-01-30
+OY599298.1|United Kingdom|United Kingdom:England|2020-12-24
+OU747807.1|United Kingdom|United Kingdom:England|2021-09-15
+OY687311.1|United Kingdom|United Kingdom:England|2022-02-14
+OP443620.1|USA|USA: Washington|2022-08-21
+OL778213.1|USA|USA: Illinois|2021-11-22
+LC669316.1|Japan|Japan|2020-12-01
+PV452011.1|USA|USA: Virginia|2023-08-22
+ON577675.1|Brazil|Brazil|2021-08-06
+OL700610.1|USA|USA: Massachusetts|2021-11-17
+OV675247.1|United Kingdom|United Kingdom:England|2022-01-07
+OP318771.1|USA|USA: California|2022-08-09
+OV488549.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-11-30
+OV602436.1|United Kingdom|United Kingdom:England|2021-12-17
+OW349429.1|United Kingdom|United Kingdom:England|2022-03-20
+ON290803.1|France|France|2021-01-25
+OM913811.1|USA|USA: South Dakota|2021-12-29
+OX003262.2|Denmark|Denmark:Sjaelland|2022-02-13
+OM116339.1|USA|USA: Ohio|2021-12-20
+OW770860.1|Denmark|Denmark:Syddanmark|2022-01-10
+OR832610.1|USA|USA: Pennsylvania|2023-11-02
+OP704965.1|USA|USA: Nebraska|2022-01-13
+OM847249.1|USA|USA: North Carolina|2022-02-08
+OV831434.1|Denmark|Denmark:Hovedstaden|2021-07-12
+ON735263.1|USA|USA: California|2022-05-18
+BS009466.1|Japan|Japan:Shiga|2022-08-04
+OP437302.1|USA|USA: New Jersey|2022-08-31
+OU657271.1|United Kingdom|United Kingdom:England|2021-08-28
+OP269436.1|USA|USA|2022-07-02
+ON516356.1|USA|USA: Arizona, Maricopa|2022-01-13
+OU908234.1|United Kingdom|United Kingdom:England|2021-10-17
+OX536376.1|United Kingdom|United Kingdom:Northern_Ireland|2021-10-22
+OK399794.1|USA|USA: Washington|2021-09-10
+ON000041.1|USA|USA: Vermont|2022-03-07
+OY091256.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-06-01
+OX238743.1|Denmark|Denmark:Midtjylland|2022-07-10
+OK249866.1|USA|USA: Texas|2021-07-03
+OM003632.1|USA|USA: North Carolina|2021-12-15
+OW471648.1|United Kingdom|United Kingdom:England|2022-03-02
+OM098177.1|USA|USA: Colorado|2021-12-18
+OM040197.1|USA|USA: California|2021-12-20
+ON450420.1|USA|USA: New Hampshire|2022-04-24
+OY013155.1|United Kingdom|United Kingdom:England|2022-04-05
+OX912937.1|United Kingdom|United Kingdom:England|2022-03-19
+OW496191.1|United Kingdom|United Kingdom:England|2022-01-10
+OV947995.1|United Kingdom|United Kingdom:England|2022-02-04
+OW094602.1|United Kingdom|United Kingdom:England|2021-12-18
+OP185060.1|Brazil|Brazil|2020-12-08
+OR985149.1|USA|USA: New Jersey|2023-12-02
+ON497391.1|USA|USA: California|2022-04-25
+OZ046896.1|United Kingdom|United Kingdom:Scotland|2022-03-25
+OM133270.1|USA|USA: California|2021-12-23
+OX211956.1|Slovakia|Slovakia|2022-06-13
+ON894558.1|USA|USA: Colorado|2022-06-10
+OY746987.1|United Kingdom|United Kingdom:England|2023-09-30
+OK063140.1|USA|USA: California|2021-08-25
+OW313473.1|Germany|Germany:Europe/Germany/Hamburg|2022-01-14
+OX262992.1|United Kingdom|United Kingdom:England|2022-07-20
+OY864553.1|United Kingdom|United Kingdom:England|2021-07-19
+OV524171.1|Switzerland|Switzerland:SG|2022-01-07
+OW860776.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-02-18
+OM335513.1|USA|USA: Louisiana|2021-12-30
+OY179160.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-12-23
+ON314048.1|France|France|2022-03-07
+ON761456.1|USA|USA: New York|2022-05-30
+OU644430.1|United Kingdom|United Kingdom:England|2021-08-30
+OW063089.1|United Kingdom|United Kingdom:England|2022-02-16
+OU696857.1|United Kingdom|United Kingdom:England|2021-09-04
+OM369292.1|USA|USA: Oklahoma, Guthrie|2022-01-07
+ON289424.1|France|France|2021-01-11
+OK062995.1|USA|USA: California|2021-08-25
+OW700522.1|Germany|Germany:Europe/Germany/Hamburg|2022-03-06
+OP332480.1|USA|USA: Virginia|2022-08-14
+OY404915.1|United Kingdom|United Kingdom:Wales|2022-04-12
+OQ890014.1|France|France|2022-12
+OV292379.1|United Kingdom|United Kingdom:England|2021-11-28
+OY509735.1|United Kingdom|United Kingdom:Wales|2021-11-23
+OW468707.1|United Kingdom|United Kingdom:England|2022-03-23
+OW608771.1|United Kingdom|United Kingdom:England|2022-04-07
+OM012576.1|USA|USA: California|2021-12-15
+ON069076.1|USA|USA|2022-02-21
+OV667551.1|Germany|Germany:Europe/Germany/Saxony|2021-12-21
+OY080114.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-10-29
+OX216124.1|Denmark|Denmark:Midtjylland|2022-06-10
+OX327106.2|Switzerland|Switzerland:ZH|2022-08-16
+OL974810.1|USA|USA: Minnesota|2021-12-02
+PP153086.1|USA|USA: New York|2024-01-02
+PP435334.1|USA|USA: Michigan|2023-10-01
+ON725458.1|USA|USA: Mississippi, Jackson|2021-08-05
+OZ204732.1|United Kingdom|United Kingdom:Wales|2024-11-05
+OV298515.1|United Kingdom|United Kingdom:England|2021-11-28
+OK270920.1|USA|USA: Texas|2021-08-26
+OL951593.1|USA|USA: Pennsylvania|2021-11-08
+OV380501.2|Switzerland|Switzerland:ZH|2021-12-11
+OX109305.1|United Kingdom|United Kingdom:Scotland|2022-06-08
+OU898151.1|Switzerland|Switzerland:SG|2021-09-30
+ON560467.1|USA|USA: Oklahoma, Yukon|2022-03-01
+OM872029.1|USA|USA: Kentucky|2022-02-10
+MZ953305.1|USA|USA: Missouri|2021-08-08
+OX657116.1|United Kingdom|United Kingdom:England|2021-12-13
+OM936538.2|USA|USA: Indiana|2022-02-22
+OQ458258.1|USA|USA|2023-01-29
+OY721984.1|United Kingdom|United Kingdom:England|2023-06-28
+OK186926.1|USA|USA: California|2021-09-07
+ON556250.1|USA|USA|2022-02-07
+OP703085.1|USA|USA: Tennessee, Shelby County|2020-12-15
+OK093012.1|USA|USA|2021-07-28
+PP503172.1|USA|USA|2024-02-05
+OU909535.1|United Kingdom|United Kingdom:England|2021-10-18
+OR510973.1|USA|USA: Washington|2023-08-17
+BS004963.1|Japan|Japan:Shizuoka, Hamamatsu|2022-08-07
+OM098304.1|USA|USA: Georgia|2021-12-20
+OX554256.1|United Kingdom|United Kingdom:Wales|2021-03-24
+ON882346.1|USA|USA: Nevada|2022-06-08
+OM561719.1|USA|USA: Alabama|2022-01-25
+OM926811.1|USA|USA: North Carolina|2022-02-24
+OP041231.1|USA|USA: Georgia|2022-07-01
+OY645881.1|United Kingdom|United Kingdom:England|2022-02-01
+ON253251.1|USA|USA: Florida|2022-04-05
+OY494944.1|United Kingdom|United Kingdom:Wales|2021-12-15
+OY435813.1|United Kingdom|United Kingdom:Wales|2021-11-05
+OR093367.1|USA|USA|2022-09-27
+OV643839.1|United Kingdom|United Kingdom:England|2021-12-20
+OV012457.1|United Kingdom|United Kingdom:Scotland|2021-10-23
+OK639242.1|USA|USA|2021-09-04
+OV599964.1|United Kingdom|United Kingdom:England|2021-12-18
+OX102680.1|United Kingdom|United Kingdom:Scotland|2022-06-10
+OY907092.1|United Kingdom|United Kingdom:England|2021-05-03
+OY854077.1|Denmark|Denmark:Sjaelland|2022-10-06
+OP315059.1|USA|USA: IA|2021-08-30
+PV434558.1|USA|USA|2024-08-13
+OR309057.1|USA|USA|2021-03-01
+OY884575.1|United Kingdom|United Kingdom:England|2022-01-02
+OY273622.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-04-02
+OV075124.1|United Kingdom|United Kingdom:England|2021-11-08
+OY135438.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-07-07
+OX680852.1|United Kingdom|United Kingdom:England|2021-07-13
+OK608880.1|USA|USA: Kansas|2021-10-03
+OU789091.1|United Kingdom|United Kingdom:England|2021-09-26
+OK207938.1|USA|USA: California|2021-09-13
+OL460100.1|USA|USA: Georgia|2021-09-24
+PQ642258.1|USA|USA: Virginia|2024-11-14
+OX029066.1|Denmark|Denmark:Sjaelland|2022-02-21
+OX059914.1|Denmark|Denmark:Sjaelland|2022-03-11
+OR308385.1|USA|USA|2020-09-11
+OP955132.1|USA|USA: Arizona|2022-11-21
+OK249065.1|USA|USA: Washington|2021-07-13
+OW453478.1|United Kingdom|United Kingdom:England|2022-03-26
+OV384146.1|Switzerland|Switzerland:TI|2021-12-10
+OV241545.1|United Kingdom|United Kingdom:England|2021-11-20
+OV408753.1|Germany|Germany:Europe/Germany/Bavaria|2021-10-05
+OX574478.1|United Kingdom|United Kingdom:Wales|2021-01-13
+OW801631.1|Denmark|Denmark:Syddanmark|2022-01-21
+OP943585.1|USA|USA: Texas|2022-11-21
+OL930447.1|USA|USA: Illinois|2021-11-18
+OQ869348.1|USA|USA: Washington|2023-04-03
+OP278887.1|Thailand|Thailand: Bangkok|2022-07-28
+OV689257.1|United Kingdom|United Kingdom:England|2022-01-10
+OK653785.1|USA|USA|2020-12-15
+PP433011.1|USA|USA: Rhode Island|2020-05-17
+OW231796.1|United Kingdom|United Kingdom:Scotland|2022-03-06
+OW100617.1|United Kingdom|United Kingdom:England|2021-12-14
+OX257118.1|United Kingdom|United Kingdom:England|2022-07-07
+OK026305.1|USA|USA: Florida|2021-07-29
+OX856233.1|United Kingdom|United Kingdom:England|2022-07-23
+OX416170.1|United Kingdom|United Kingdom:England|2023-01-09
+ON695023.1|USA|USA: Alabama|2022-05-25
+PQ027735.1|USA|USA: New Jersey|2024-05-16
+ON635226.1|USA|USA: Georgia|2022-05-16
+OP736696.1|USA|USA: Nevada|2022-10-12
+OM948180.1|USA|USA: Maryland|2022-02-27
+OP448755.1|USA|USA: Texas|2022-08-31
+OV515259.1|United Kingdom|United Kingdom:England|2022-01-03
+OP647698.1|USA|USA: IA|2021-11-01
+OL958262.1|USA|USA: Missouri|2021-12-04
+OY607904.1|United Kingdom|United Kingdom:England|2020-12-09
+OP608174.1|USA|USA: Florida|2022-09-26
+OK246225.1|USA|USA: Pennsylvania|2021-04-19
+OY800494.1|Denmark|Denmark:Syddanmark|2023-01-04
+OR345883.1|USA|USA|2023-06-15
+OY485594.1|United Kingdom|United Kingdom:Wales|2022-03-06
+OP856441.2|USA|USA|2022-09-23
+OY000824.1|United Kingdom|United Kingdom:England|2022-08-02
+OY173681.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-12-07
+ON826393.1|USA|USA: North Carolina|2022-06-09
+OW279657.1|United Kingdom|United Kingdom:England|2022-03-16
+OX762989.1|United Kingdom|United Kingdom:England|2021-08-16
+OY838823.1|Denmark|Denmark:Midtjylland|2022-10-09
+OY902791.1|United Kingdom|United Kingdom:England|2021-12-31
+OY471536.1|United Kingdom|United Kingdom:Wales|2021-10-17
+OM070751.1|USA|USA: Massachusetts|2021-12-21
+OY053992.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-10-13
+OV112354.1|United Kingdom|United Kingdom:England|2021-11-22
+OY575207.1|United Kingdom|United Kingdom:Wales|2021-10-16
+OM807455.1|USA|USA: Massachusetts|2022-02-11
+OQ216268.2|USA|USA|2022-12-12
+OM478423.1|USA|USA: California|2022-01-24
+OP289592.1|USA|USA: West Virginia|2022-05-22
+OL946233.1|USA|USA: Arizona|2021-11-02
+OR456604.1|USA|USA|2023-05-31
+PP052703.1|USA|USA|2023-11-01
+OM724495.1|USA|USA: Arizona|2022-02-02
+OV647390.1|United Kingdom|United Kingdom:England|2021-12-20
+PQ865056.1|USA|USA|2024-12-10
+OX625584.1|United Kingdom|United Kingdom:England|2021-10-06
+OV129998.1|United Kingdom|United Kingdom:England|2021-11-10
+OV875140.1|United Kingdom|United Kingdom:England|2022-01-30
+OU994390.1|United Kingdom|United Kingdom:England|2021-11-02
+OY068166.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-10-21
+OQ774850.1|USA|USA: Michigan|2022-05-17
+OV477237.1|United Kingdom|United Kingdom:England|2021-12-07
+OW269285.1|United Kingdom|United Kingdom:England|2022-03-14
+OY640529.1|United Kingdom|United Kingdom:England|2022-02-24
+OK461170.1|USA|USA: North Carolina|2021-09-12
+OL517298.1|USA|USA: Minnesota|2021-09-09
+OU555416.1|United Kingdom|United Kingdom:England|2021-08-07
+OX360798.1|United Kingdom|United Kingdom:England|2022-10-11
+OV973288.1|Switzerland|Switzerland:TI|2022-02-15
+OP128473.2|USA|USA|2022-07-11
+ON400279.1|USA|USA|2022-01-30
+OP458494.1|USA|USA: VA|2022-08
+OP181907.1|USA|USA: New Jersey|2022-07-22
+OY829830.1|Denmark|Denmark:Hovedstaden|2022-11-10
+OV671400.1|Germany|Germany:Europe/Germany/Bavaria|2021-12-11
+OY171340.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-10-28
+OX565104.1|United Kingdom|United Kingdom:Wales|2020-12-01
+OV964794.1|United Kingdom|United Kingdom:England|2022-02-08
+OM108273.1|USA|USA: MS|2021-12-08
+OL941585.1|USA|USA: Oklahoma, Guymon|2021-08-19
+OY752672.1|United Kingdom|United Kingdom:England|2023-10-10
+ON771278.1|USA|USA: Connecticut|2022-05-31
+OQ072594.1|USA|USA: New York|2022-12-04
+OM177460.1|USA|USA|2021-12-15
+ON054792.1|USA|USA: FL|2022-01-11
+OP932252.1|USA|USA|2022-11-02
+OP563491.1|USA|USA: Wisconsin, Dane County|2022-01-30
+OK029339.1|USA|USA: Texas|2021-07-30
+OV710206.1|United Kingdom|United Kingdom:England|2022-01-08
+PP189179.1|USA|USA: New York|2024-01-05
+ON283488.1|France|France|2020-10-21
+OM900287.2|USA|USA: Florida|2022-02-16
+OV317066.1|United Kingdom|United Kingdom:England|2021-11-13
+OK200890.1|USA|USA: Virginia|2021-08-31
+OZ230666.1|Denmark|Denmark:Nordjylland|2021-07-28
+OX742450.1|United Kingdom|United Kingdom:England|2022-03-17
+OY197041.1|Germany|Germany:Europe/Germany/Brandenburg|2022-07-16
+OY610841.1|United Kingdom|United Kingdom:England|2021-11-01
+OP166314.1|USA|USA: Washington|2022-07-20
+OM431828.1|USA|USA: Oklahoma|2022-01-14
+OW724887.1|Denmark|Denmark:Sjaelland|2021-12-28
+OP291986.1|USA|USA|2022-06-07
+PQ803718.1|USA|USA|2024-11-27
+OX827115.1|United Kingdom|United Kingdom:England|2020
+OV167401.1|United Kingdom|United Kingdom:England|2021-11-20
+OW117617.1|United Kingdom|United Kingdom:England|2022-02-16
+OY533726.1|United Kingdom|United Kingdom:Wales|2021-12-05
+OV209035.1|Germany|Germany:Europe/Germany/Berlin|2021-11-16
+ON286173.1|France|France|2020-03-31
+OP280132.1|USA|USA|2022-07-14
+OU599870.1|United Kingdom|United Kingdom:England|2021-08-19
+BS004775.1|Japan|Japan:Shizuoka, east|2022-05-18
+OV728880.1|United Kingdom|United Kingdom:England|2022-01-14
+OW202611.1|United Kingdom|United Kingdom:England|2022-03-07
+OL619001.1|USA|USA: California|2021-11-16
+OX913459.1|United Kingdom|United Kingdom:England|2022-02-27
+OM841183.1|USA|USA|2022-01-24
+PQ040959.1|USA|USA: New York|2024-07-01
+OK077409.1|USA|USA: FL|2021-07-26
+OV645375.1|United Kingdom|United Kingdom:Wales|2021-12-20
+OM521777.1|USA|USA: Maryland|2022-01-21
+OL359492.1|USA|USA: Florida|2021-10-14
+OK131847.1|USA|USA: Kentucky|2021-08-26
+OM819918.1|USA|USA: North Carolina|2022-02-09
+ON176884.1|USA|USA: New York|2022-03-20
+OV365647.1|United Kingdom|United Kingdom:England|2021-11-30
+OL685665.1|USA|USA|2021-09-20
+OK487428.1|USA|USA: CO|2021-09-21
+ON223630.1|USA|USA|2022-01-31
+OY826955.1|Denmark|Denmark:Sjaelland|2022-11-09
+OL979818.1|Hong Kong|Hong Kong|2020
+OL893617.1|USA|USA: Michigan|2021-03-15
+OP568338.1|USA|USA: Nevada|2022-09-14
+OP282325.1|USA|USA: Florida|2022-08-05
+OV916508.1|Denmark|Denmark:Midtjylland|2021-05-31
+OW224918.1|United Kingdom|United Kingdom:England|2022-03-07
+OW016639.1|United Kingdom|United Kingdom:Scotland|2022-02-13
+OL662448.1|USA|USA: Massachusetts|2021-11-16
+OY909795.1|United Kingdom|United Kingdom:England|2022-03-12
+OR636360.1|USA|USA: Virginia|2023-09-11
+OP996870.1|USA|USA: Kansas|2022-11-26
+OW418695.1|United Kingdom|United Kingdom:England|2022-03-24
+ON907526.1|USA|USA: Arizona, Maricopa|2022-04-06
+OP117571.1|USA|USA: New York|2022-07-12
+PQ328387.1|USA|USA: Louisiana, Caddo parish|2024-08-17
+OP865431.1|USA|USA: California|2022-11-05
+OL665996.1|USA|USA: Colorado|2021-10-28
+OU963799.1|United Kingdom|United Kingdom:England|2021-09-24
+PQ218844.1|USA|USA|2024-07-23
+OY945174.1|United Kingdom|United Kingdom:Wales|2020-10-21
+ON217254.1|USA|USA|2021-12-27
+OY875709.1|United Kingdom|United Kingdom:England|2021-02-22
+OW088219.1|United Kingdom|United Kingdom:Wales|2022-02-19
+OW467927.1|United Kingdom|United Kingdom:England|2022-02-09
+OW358827.1|United Kingdom|United Kingdom:England|2022-03-17
+OX246487.1|United Kingdom|United Kingdom:England|2022-07-11
+OW067101.1|United Kingdom|United Kingdom:Scotland|2022-02-13
+OX826754.1|United Kingdom|United Kingdom:England|2022-01-04
+OY856585.1|United Kingdom|United Kingdom:England|2020-11-19
+OV823793.1|United Kingdom|United Kingdom:England|2022-01-24
+OV951571.1|United Kingdom|United Kingdom:England|2022-02-06
+OP008562.1|USA|USA: Louisiana|2022-06-26
+OK202122.1|USA|USA: Arkansas|2021-08-19
+OY406951.1|United Kingdom|United Kingdom:Wales|2023-03-21
+OM651921.1|USA|USA: Texas|2022-01-31
+OX913912.1|United Kingdom|United Kingdom:England|2022-03-03
+OV321057.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-12-07
+ON052774.1|India|India|2021-12-23
+PQ371267.1|USA|USA: Washington, Snohomish County|2022-07-16
+OW064925.1|United Kingdom|United Kingdom:England|2022-02-15
+OX578115.1|United Kingdom|United Kingdom:Northern_Ireland|2021-10-12
+OX791499.1|United Kingdom|United Kingdom:England|2022-03-14
+OX011415.1|Denmark|Denmark:Hovedstaden|2022-02-22
+OX052236.1|Denmark|Denmark:Midtjylland|2022-03-05
+ON824044.1|USA|USA: Arizona|2022-06-03
+OX964143.1|United Kingdom|United Kingdom:England|2022-01-12
+OV468125.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-12-12
+OQ895395.1|France|France|2022-04
+OL400293.1|USA|USA: Utah|2021-10-08
+MZ987251.1|USA|USA: Florida|2021-08-13
+OX522219.1|United Kingdom|United Kingdom:Northern_Ireland|2021-07-22
+OW708257.1|Denmark|Denmark:Hovedstaden|2021-12-13
+BS003068.1|Japan|Japan:Shizuoka, Hamamatsu|2022-01-23
+OV275704.1|United Kingdom|United Kingdom:England|2021-11-27
+OM738797.1|USA|USA: New York|2022-02-08
+OW117521.1|United Kingdom|United Kingdom:England|2022-02-17
+OM266635.1|USA|USA: Massachusetts|2022-01-04
+OM075096.1|USA|USA: North Carolina|2021-12-18
+OM462378.1|Germany|Germany|2021-09-30
+OW866916.1|Germany|Germany:Europe/Germany/Hamburg|2022-02-18
+OK611975.1|USA|USA: Virginia|2021-10-07
+OW221957.1|United Kingdom|United Kingdom:England|2022-03-11
+OV014560.1|United Kingdom|United Kingdom:England|2021-11-03
+OV054556.1|United Kingdom|United Kingdom:England|2021-11-03
+OM717686.1|USA|USA: Massachusetts|2022-02-04
+OV902683.1|Denmark|Denmark:Hovedstaden|2021-06-07
+OK254565.1|USA|USA: Utah|2021-09-13
+OU952400.1|Switzerland|Switzerland:LU|2021-10-11
+OX546566.1|United Kingdom|United Kingdom:Wales|2021-02-11
+OV888974.1|Denmark|Denmark:Nordjylland|2022-01-13
+OK311676.1|USA|USA|2021-07-23
+ON924108.1|USA|USA: FL|2022-01-05
+OV229356.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-11-21
+OM804313.1|USA|USA: California|2022-02-09
+OQ776702.1|USA|USA: Nebraska|2021-10-25
+OV081830.1|United Kingdom|United Kingdom:England|2021-11-01
+OR685319.1|USA|USA: Illinois, Chicago|2023-08-29
+OK655664.1|USA|USA|2021-09-03
+OX529228.1|United Kingdom|United Kingdom:Northern_Ireland|2021-05-30
+OX449161.1|Slovakia|Slovakia|2023-02-06
+OR611395.1|USA|USA: Virginia|2021
+OP875567.1|USA|USA: California|2022-11-06
+OY229489.1|Germany|Germany:Europe/Germany/Thuringia|2023-02-17
+OY939143.1|United Kingdom|United Kingdom:England|2021-07-01
+OV012948.1|United Kingdom|United Kingdom:Scotland|2021-10-23
+ON316464.1|USA|USA|2022-01-04
+OW908607.1|Germany|Germany:Europe/Germany/Saarland|2022-02-19
+OK145245.1|USA|USA: California|2021-08-06
+OV174056.1|United Kingdom|United Kingdom:England|2021-11-15
+OV094219.1|United Kingdom|United Kingdom:England|2021-10-31
+ON589966.1|USA|USA: North Carolina|2022-05-09
+OX856688.1|United Kingdom|United Kingdom:England|2022-12-24
+PV366975.1|USA|USA: New Jersey|2025-03-08
+OM973227.1|USA|USA: Vermont|2022-02-28
+ON515649.1|USA|USA: FL|2022-01-18
+OY140340.1|Germany|Germany:Europe/Germany/Bavaria|2022-06-12
+OP116546.1|USA|USA: New York|2022-07-09
+OY014572.1|Germany|Germany:Europe/Germany/Saxony|2022-05-30
+OX354297.1|United Kingdom|United Kingdom:England|2022-09-27
+ON204637.1|USA|USA|2022-01-26
+OY256176.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2023-03-03
+MZ904970.1|USA|USA: Massachusetts|2021-08-16
+OM819824.1|USA|USA: California|2022-02-09
+OP911804.1|USA|USA: Georgia|2022-11-14
+ON655072.1|USA|USA: California|2022-05-20
+OM635688.1|USA|USA|2021-10-08
+OQ131474.1|USA|USA: Pennsylvania|2022-12-11
+OZ186093.1|United Kingdom|United Kingdom:Scotland|2024-09-05
+OU878114.1|United Kingdom|United Kingdom:England|2021-10-04
+OU917427.1|United Kingdom|United Kingdom:England|2021-10-17
+OY779287.1|Denmark|Denmark|2023-08-28
+OP401088.1|USA|USA: Georgia|2022-08-30
+ON102256.1|USA|USA|2022-02-21
+OX810474.1|United Kingdom|United Kingdom:England|2022-05-29
+OV091744.1|United Kingdom|United Kingdom:England|2021-10-30
+OQ457313.1|Iraq|Iraq|2022-05-08
+OM347197.1|USA|USA|2022-01-07
+OY716522.1|United Kingdom|United Kingdom:England|2022-01-19
+OR977420.1|USA|USA: New York|2023-11-30
+PQ171223.1|USA|USA: Washington, Lewis County|2021-08-25
+OR150541.1|USA|USA: Florida|2023-06-06
+OM995645.2|USA|USA|2022-02-15
+OX604737.1|United Kingdom|United Kingdom:England|2021-01-18
+OY461291.1|United Kingdom|United Kingdom:Wales|2021-10-07
+PQ989852.1|France|France|2021-11-16
+OP634706.1|New Zealand|New Zealand|2022-05-11
+OW129343.1|United Kingdom|United Kingdom:Scotland|2022-02-24
+OQ897586.1|France|France|2020-10
+OL474133.1|USA|USA|2021-02-05
+OX010584.1|Denmark|Denmark:Hovedstaden|2022-02-24
+OW152640.1|United Kingdom|United Kingdom:Scotland|2022-02-27
+OM079621.1|USA|USA: Arizona|2021-12-16
+OU542552.1|United Kingdom|United Kingdom:England|2021-08-05
+OV174082.1|United Kingdom|United Kingdom:England|2021-11-17
+OU997847.1|United Kingdom|United Kingdom:England|2021-10-25
+OY859481.1|United Kingdom|United Kingdom:England|2021-02-21
+OY462574.1|United Kingdom|United Kingdom:Wales|2022-02-21
+OK140906.1|USA|USA: Texas|2021-08-21
+OK466851.1|USA|USA: Arizona, Pinal|2021-07-08
+ON350065.1|USA|USA: California|2022-04-13
+ON708255.1|USA|USA: New Jersey|2022-05-21
+OK129561.1|USA|USA: North Carolina|2021-08-19
+OR753302.1|USA|USA: Michigan|2023-09-27
+OU598031.1|United Kingdom|United Kingdom:England|2021-08-18
+OP855424.1|Brazil|Brazil|2021-03-14
+OK543386.1|USA|USA: California|2021-10-06
+OV242737.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2021-11-17
+OY958806.1|United Kingdom|United Kingdom:England|2021-11-13
+OK011135.1|USA|USA: Alabama|2021-08-08
+OX667877.1|United Kingdom|United Kingdom:England|2022-04-09
+OU742980.1|United Kingdom|United Kingdom:England|2021-09-12
+OY107655.1|Germany|Germany:Europe/Germany/Bavaria|2022-04-19
+OV542443.1|Germany|Germany:Europe/Germany/Saxony|2021-12-02
+OU637266.1|United Kingdom|United Kingdom:England|2021-08-28
+OY207136.1|Germany|Germany:Europe/Germany/Bavaria|2022-07-27
+ON220295.1|USA|USA|2021-10-06
+OL967522.1|USA|USA: Illinois|2021-11-29
+OX034694.1|United Kingdom|United Kingdom:England|2022-04-07
+ON732258.1|USA|USA: Ohio|2022-05-22
+ON928313.1|USA|USA: North America, Oregon,Unknown County|2022-06-25
+ON349737.1|USA|USA: New Jersey|2022-04-12
+OW167250.1|United Kingdom|United Kingdom:England|2022-03-02
+OW694210.1|Germany|Germany:Europe/Germany/Bavaria|2022-03-10
+OM572374.1|USA|USA: Idaho|2022-01-27
+OY040596.1|Germany|Germany:Europe/Germany/Saxony|2022-10-04
+OR306867.1|USA|USA|2020-10-20
+OL564545.1|USA|USA: California|2021-10-29
+OX384610.1|Switzerland|Switzerland:BE|2022-11-20
+OY200895.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-05-10
+OY748596.1|United Kingdom|United Kingdom:England|2023-09-30
+OW494057.1|United Kingdom|United Kingdom:England|2022-03-26
+ON148993.1|USA|USA|2021-09-10
+OV573612.1|United Kingdom|United Kingdom:England|2021-12-15
+OM369027.1|USA|USA: Oklahoma, Catossa|2022-01-10
+OP613644.1|USA|USA: New York City, NY|2022-07-24
+ON761216.1|USA|USA: Texas|2022-05-29
+OM309803.1|USA|USA: California|2021-12-26
+OX594572.1|United Kingdom|United Kingdom:England|2020-12-26
+ON665428.1|USA|USA|2021-12-30
+OM188617.1|USA|USA: Washington|2021-12-24
+OQ643738.1|USA|USA: New York|2023-02-28
+OQ185598.1|USA|USA: Oklahoma, Bethany|2022-01-14
+OX603254.1|United Kingdom|United Kingdom:England|2021-02-09
+OX089534.1|United Kingdom|United Kingdom:England|2022-04-07
+OY164039.1|Germany|Germany:Europe/Germany/Rhineland-Palatinate|2022-10-17
+OX344596.1|Liechtenstein|Liechtenstein|2022-09-12
+OV993370.1|United Kingdom|United Kingdom:England|2022-02-10
+ON829423.1|USA|USA: Pennsylvania|2022-06-03
+OW527623.1|Denmark|Denmark:Hovedstaden|2021-11-08
+OV771147.1|United Kingdom|United Kingdom:England|2022-01-17
+OL556122.1|USA|USA: Kansas|2021-10-26
+OZ007829.1|Slovakia|Slovakia|2023-12-11
+OX997369.1|United Kingdom|United Kingdom:England|2021-07-16
+OK478799.1|USA|USA: California|2021-09-17
+OV509682.1|United Kingdom|United Kingdom:England|2021-12-09
+OP458147.1|USA|USA: Oregon|2022-08-15
+OZ234344.1|Denmark|Denmark:Hovedstaden|2021-11-20
+OV482491.1|United Kingdom|United Kingdom:England|2021-12-31
+OV315134.1|United Kingdom|United Kingdom:Scotland|2021-12-14
+OL959783.1|USA|USA: Minnesota|2021-12-02
+OV864567.1|United Kingdom|United Kingdom:England|2022-01-28
+OU837110.1|United Kingdom|United Kingdom:England|2021-10-01
+OM047435.1|USA|USA|2021-09-23
+ON941728.1|USA|USA: California|2022-06-23
+OY622860.1|United Kingdom|United Kingdom:England|2022-01-27
+OX170900.1|Denmark|Denmark:Syddanmark|2022-04-09
+ON799759.1|USA|USA: Massachusetts|2022-05-31
+OP372807.1|USA|USA: Texas|2022-08-23
+OX058586.1|Denmark|Denmark:Hovedstaden|2022-03-11
+PP065142.1|USA|USA: Arkansas|2023-12-14
+ON592425.1|USA|USA: New Jersey|2022-05-11
+OY077455.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-07-27
+OY635590.1|United Kingdom|United Kingdom:England|2022-01-07
+OM165698.1|USA|USA: Massachusetts|2021-12-29
+OM141773.1|USA|USA: New Jersey|2021-12-14
+OX937400.1|United Kingdom|United Kingdom:England|2021-07-28
+OQ785421.1|USA|USA: Washington, King County|2022-04-15
+OP494764.1|USA|USA|2022-06-14
+OL831538.1|USA|USA: California|2021-12-07
+OW185127.1|United Kingdom|United Kingdom:England|2022-03-07
+OW079736.1|United Kingdom|United Kingdom:England|2022-02-23
+OY021706.1|Germany|Germany:Europe/Germany/Bavaria|2022-09-12
+OX518380.1|United Kingdom|United Kingdom:Northern_Ireland|2022-02-09
+OQ400106.1|USA|USA: Florida|2023-01-23
+OX455229.1|United Kingdom|United Kingdom:England|2023-03-07
+OV684840.1|United Kingdom|United Kingdom:England|2022-01-02
+OL949652.1|USA|USA: California|2021-11-07
+OX604376.1|United Kingdom|United Kingdom:England|2020-11-10
+OL949770.1|USA|USA: Indiana|2021-11-07
+OP641505.1|New Zealand|New Zealand|2022-03-22
+OX129681.1|Denmark|Denmark:Midtjylland|2022-03-22
+OX770112.1|United Kingdom|United Kingdom:England|2020
+OX384559.1|Switzerland|Switzerland:BE|2022-11-26
+OX888810.1|United Kingdom|United Kingdom:England|2022-02-03
+ON815224.1|USA|USA|2022-05-25
+OW966322.1|United Kingdom|United Kingdom:England|2022-05-10
+OY732059.1|United Kingdom|United Kingdom:England|2023-08-25
+OL463353.1|USA|USA: Massachusetts|2021-11-04
+OM500765.1|USA|USA: California|2022-01-20
+OM997382.1|USA|USA|2021-09-11
+OM953737.1|USA|USA: SC, UNION|2022-01-24
+OU640267.1|United Kingdom|United Kingdom:England|2021-08-27
+OU718007.1|United Kingdom|United Kingdom:Scotland|2021-09-09
+ON338155.1|USA|USA|2021-10-07
+OV232655.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-11-23
+OV737549.1|Switzerland|Switzerland:SG|2022-01-11
+ON207388.1|USA|USA: Washington,Snohomish County|2021-12-28
+OX110350.1|United Kingdom|United Kingdom:England|2022-06-13
+OR855595.1|USA|USA: New York|2023-11-13
+OY640360.1|United Kingdom|United Kingdom:England|2022-01-18
+OX667276.1|United Kingdom|United Kingdom:England|2021-07-10
+PP462930.1|USA|USA: Minnesota|2024-01-25
+OW122368.1|Slovakia|Slovakia|2022-02-07
+OV814597.1|United Kingdom|United Kingdom:England|2022-01-24
+OV227125.1|United Kingdom|United Kingdom:England|2021-11-23
+OX341965.1|Slovakia|Slovakia|2022-08-19
+OW019080.1|United Kingdom|United Kingdom:England|2022-02-14
+OX904677.1|United Kingdom|United Kingdom:England|2022-01-05
+OU678364.1|United Kingdom|United Kingdom:England|2021-09-01
+OK407054.1|USA|USA: North Carolina|2021-08-24
+OV564161.1|United Kingdom|United Kingdom:England|2022-01-07
+OV992506.2|Switzerland|Switzerland:TG|2022-02-08
+OU757576.1|United Kingdom|United Kingdom:England|2021-09-15
+OY203408.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-05-17
+OU993523.1|United Kingdom|United Kingdom:England|2021-10-24
+OV169828.1|United Kingdom|United Kingdom:England|2021-11-18
+OW487864.1|United Kingdom|United Kingdom:Scotland|2022-03-27
+OW811071.1|Germany|Germany:Europe/Germany/Brandenburg|2022-02-10
+PQ232672.1|USA|USA|2024-08-05
+ON240744.2|USA|USA|2022-01-27
+OY907625.1|United Kingdom|United Kingdom:England|2021-07-25
+OP041105.1|USA|USA: New York|2022-07-01
+ON723584.1|USA|USA: Massachusetts|2022-05-25
+PP348311.1|USA|USA: Arizona|2024-01-29
+OY342247.1|United Kingdom|United Kingdom:England|2021-07-12
+OX725614.1|United Kingdom|United Kingdom:England|2022-02-05
+ON305765.2|USA|USA|2022-01-19
+OP633403.1|New Zealand|New Zealand|2022-04-21
+OM766788.1|USA|USA: Louisiana|2022-02-03
+OK061376.1|USA|USA: Colorado|2021-08-23
+OU752451.1|United Kingdom|United Kingdom:Scotland|2021-09-15
+OV087125.1|United Kingdom|United Kingdom:England|2020
+OP312378.1|USA|USA: FL|2022-06-29
+OK519279.1|USA|USA: Colorado|2021-09-24
+OP349517.1|USA|USA: Rhode Island|2022-08-15
+OX169165.1|Denmark|Denmark:Midtjylland|2022-04-09
+OW214197.1|United Kingdom|United Kingdom:England|2022-03-09
+OL983517.1|USA|USA: Michigan|2021-08-15
+OY110200.1|Germany|Germany:Europe/Germany/Bavaria|2022-04-12
+ON415919.1|USA|USA: Massachusetts|2022-04-22
+OM151385.1|USA|USA|2021-07-06
+OX084331.1|United Kingdom|United Kingdom:England|2022-01-12
+OX536489.1|United Kingdom|United Kingdom:Northern_Ireland|2022-03-19
+OW376022.1|United Kingdom|United Kingdom:England|2022-03-21
+OU901048.1|United Kingdom|United Kingdom:England|2021-10-14
+OX455599.1|Switzerland|Switzerland:Bern|2020
+OZ175022.1|United Kingdom|United Kingdom:England|2024-07-19
+OM172381.1|USA|USA: California|2021-12-27
+OY495907.1|United Kingdom|United Kingdom:Wales|2021-10-17
+OP564798.1|USA|USA: New Mexico|2022-07-23
+OM428673.1|USA|USA: New Jersey|2022-01-12
+MZ978067.1|USA|USA: California|2021-07-26
+OQ612901.1|USA|USA: TN|2023-02-01
+OR314573.1|USA|USA|2020-11-26
+OL886072.1|USA|USA: Texas|2021-11-14
+OM152895.1|USA|USA|2021-07-19
+OL843508.1|USA|USA|2021-11-20
+OV450131.1|United Kingdom|United Kingdom:England|2021-12-04
+ON709603.1|USA|USA: New Jersey|2022-05-24
+OM404541.1|USA|USA: North Carolina|2022-01-17
+OU932870.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-08-27
+OY189564.1|Germany|Germany:Europe/Germany/Lower Saxony|2022-07-21
+OR308788.1|USA|USA|2020-11-03
+OM768136.1|USA|USA: Georgia|2022-02-05
+OK607503.1|USA|USA: West Virginia|2021-09-29
+ON851924.1|USA|USA: Pennsylvania|2022-06-07
+OP960796.1|USA|USA: Illinois|2022-11-20
+MZ970850.1|USA|USA: Washington|2021-07-26
+OX720464.1|United Kingdom|United Kingdom:England|2022-03-15
+OK191144.1|USA|USA: Florida|2021-03-27
+OV111078.1|Switzerland|Switzerland:ZH|2021-11-18
+OV255965.1|United Kingdom|United Kingdom:England|2021-11-23
+OY227872.1|Germany|Germany:Europe/Germany/Bavaria|2022-02-01
+OX187603.1|Denmark|Denmark:Sjaelland|2022-04-20
+OV441217.1|United Kingdom|United Kingdom:Wales|2021-12-23
+OK385550.1|USA|USA|2021-07-30
+OX173973.1|Denmark|Denmark:Hovedstaden|2022-04-15
+MZ896526.1|USA|USA: California|2021-08-11
+OY429025.1|United Kingdom|United Kingdom:Wales|2022-01-31
+OY298082.1|United Kingdom|United Kingdom:England|2021-07-06
+OV264753.1|United Kingdom|United Kingdom:England|2021-11-22
+OV055703.1|United Kingdom|United Kingdom:England|2021-11-08
+OU642814.1|Germany|Germany:Europe/Germany/Bavaria|2021-08-16
+OZ190170.1|United Kingdom|United Kingdom|2022-07-20
+OX307963.1|Iceland|Iceland|2021-12-29
+OV605980.1|United Kingdom|United Kingdom:England|2021-12-18
+OW782734.1|Denmark|Denmark:Hovedstaden|2022-01-16
+MZ942033.1|USA|USA: New York|2021-08-07
+OX849134.1|United Kingdom|United Kingdom:England|2022-07-24
+ON266356.1|France|France|2022-01-06
+OX769999.1|United Kingdom|United Kingdom:England|2020
+ON635912.1|USA|USA: Minnesota|2022-05-10
+OV694821.1|United Kingdom|United Kingdom:England|2022-01-08
+OX685763.1|United Kingdom|United Kingdom:England|2022-03-22
+PQ047810.1|USA|USA: Vermont|2024-07-07
+OZ041911.1|United Kingdom|United Kingdom:Scotland|2022-04-20
+OY515806.1|United Kingdom|United Kingdom:Wales|2021-12-12
+ON255094.1|USA|USA: Arizona|2022-03-29
+OW867377.1|Germany|Germany:Europe/Germany/Bavaria|2022-02-25
+ON815136.1|USA|USA: FL|2022-06-01
+OX716138.1|United Kingdom|United Kingdom:England|2021-08-11
+OX068718.1|United Kingdom|United Kingdom:Scotland|2022-03-03
+OY462932.1|United Kingdom|United Kingdom:Wales|2022-04-20
+PQ416421.1|USA|USA: New York|2024-09-19
+OZ052150.1|United Kingdom|United Kingdom:England|2021-06-27
+OU842432.1|United Kingdom|United Kingdom:England|2021-10-01
+OY757458.1|United Kingdom|United Kingdom:Wales|2023-10-23
+PQ783397.1|France|France|2021-09-21
+OY450924.1|United Kingdom|United Kingdom:Wales|2021-10-09
+ON710563.1|USA|USA: South Carolina|2022-05-25
+OX208870.1|Denmark|Denmark:Midtjylland|2022-05-25
+OM291957.1|USA|USA|2021-12-29
+OP600810.1|USA|USA: Virginia|2022-08-26
+OV836346.1|United Kingdom|United Kingdom:Scotland|2022-01-22
+OY359289.1|United Kingdom|United Kingdom:England|2021-06-04
+OP158003.1|USA|USA: Tennessee, Shelby County|2022-05-31
+OV047506.1|United Kingdom|United Kingdom:England|2021-11-01
+OU634089.1|United Kingdom|United Kingdom:England|2021-08-26
+OQ356890.1|USA|USA: Maryland|2023-01-14
+OL524489.1|USA|USA: Florida|2021-07-26
+MZ999357.1|USA|USA: New York|2021-08-10
+OW790591.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-02-07
+OU568516.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-07-28
+OX862001.1|United Kingdom|United Kingdom:England|2022-01-21
+PV290535.1|USA|USA: DE|2025-03-02
+OX472255.1|United Kingdom|United Kingdom:England|2020-05-28
+OK311448.1|USA|USA|2021-07-27
+OV097926.1|United Kingdom|United Kingdom:England|2021-11-06
+OQ698316.1|USA|USA|2023-02-25
+OX289327.1|Denmark|Denmark:Midtjylland|2022-07-15
+OP107130.1|USA|USA: Georgia|2022-07-16
+OW475084.1|United Kingdom|United Kingdom:Scotland|2022-01-10
+OP698387.1|USA|USA|2022-09-20
+OY079676.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-05-23
+OK455455.1|USA|USA: New Hampshire|2021-09-19
+OX737396.1|United Kingdom|United Kingdom:England|2022-06-11
+OU895199.1|United Kingdom|United Kingdom:England|2020
+OK444264.1|USA|USA: Georgia|2021-09-09
+OP114211.1|USA|USA: Minnesota|2022-07-06
+PQ029322.1|USA|USA: California|2024-06-09
+OW559858.1|United Kingdom|United Kingdom:England|2022-04-12
+OX838083.1|United Kingdom|United Kingdom:England|2022-03-24
+PQ075621.1|USA|USA: TN|2024-01-08
+PQ145442.1|USA|USA: Puerto Rico|2024-06-24
+OY898362.1|United Kingdom|United Kingdom:England|2020
+OK462870.1|USA|USA: Illinois|2021-09-19
+ON545469.1|USA|USA: Massachusetts|2022-05-02
+OU716590.1|United Kingdom|United Kingdom:England|2021-09-10
+OL341090.1|USA|USA: California|2021-10-22
+OV264186.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-10-20
+OW981080.1|United Kingdom|United Kingdom:England|2022-03-25
+OP325765.1|USA|USA: Alaska, Gulf Coast|2022-04-26
+OL748214.1|USA|USA: Georgia|2021-11-15
+ON208877.1|USA|USA|2022-01-26
+OK344979.1|USA|USA: Vermont|2021-09-20
+OM286186.1|USA|USA: Oklahoma, Antlers|2021-12-21
+OU734823.1|Switzerland|Switzerland:BS|2021-09-11
+OU744083.1|United Kingdom|United Kingdom:Scotland|2021-09-15
+OV921593.1|Denmark|Denmark:Hovedstaden|2021-07-15
+MZ937419.1|USA|USA: Mississippi|2021-08-03
+OP335850.1|USA|USA: Virginia|2022-08-19
+OP231151.1|USA|USA|2022-07-12
+OL913033.1|Kenya|Kenya|2021-10-31
+OW904451.1|Germany|Germany:Europe/Germany/Hamburg|2022-02-25
+OW463210.1|United Kingdom|United Kingdom:Scotland|2021-10-11
+PP063203.1|USA|USA|2023-11-09
+OP166116.1|USA|USA: Kentucky|2022-07-19
+OP662473.1|USA|USA: North Carolina|2022-10-05
+OY793681.1|Denmark|Denmark:Sjaelland|2023-02-05
+OR311359.1|USA|USA|2020-10-04
+PQ982584.1|France|France|2021-08-31
+OL802305.1|USA|USA: Massachusetts|2021-11-29
+OX772764.1|United Kingdom|United Kingdom:England|2021-11-02
+OZ085270.1|United Kingdom|United Kingdom:England|2024-04-16
+OM279836.1|USA|USA: Georgia|2021-12-30
+OM121640.1|USA|USA: Texas|2021-12-20
+OM280961.1|USA|USA|2021-12-06
+OV734347.1|United Kingdom|United Kingdom:England|2022-01-16
+OM060915.1|USA|USA: Minnesota|2021-12-08
+OY567137.1|United Kingdom|United Kingdom:Wales|2021-09-28
+OX067619.1|Denmark|Denmark:Nordjylland|2022-03-09
+OZ090389.1|United Kingdom|United Kingdom:Scotland|2024-05-10
+OY872360.1|United Kingdom|United Kingdom:England|2020-03-30
+OX852761.1|United Kingdom|United Kingdom:England|2023-03-21
+OM246586.1|USA|USA|2021-10-15
+OM871073.1|USA|USA: Alabama|2022-01-30
+OX449975.1|United Kingdom|United Kingdom:England|2023-02-28
+OW571011.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-02-17
+OW144789.1|United Kingdom|United Kingdom:England|2022-03-01
+OV205470.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-11-09
+OM266031.1|USA|USA: Rhode Island|2021-12-28
+OK667747.1|USA|USA: Florida|2021-10-16
+OW206915.1|United Kingdom|United Kingdom:England|2022-03-07
+OL785722.1|USA|USA: Virginia|2021-09-12
+OQ097995.1|USA|USA|2022-02-09
+OX056751.1|Denmark|Denmark:Midtjylland|2022-03-07
+PQ277857.1|USA|USA: Florida|2024-08-20
+OV697137.1|United Kingdom|United Kingdom:England|2022-01-08
+OL709643.1|USA|USA: South Carolina, Central|2021-03-12
+OV705656.1|United Kingdom|United Kingdom:England|2022-01-05
+OV308151.1|United Kingdom|United Kingdom:England|2021-11-28
+OW217865.1|United Kingdom|United Kingdom:England|2022-03-07
+OL898164.1|USA|USA: California|2021-12-08
+PQ085559.1|Brazil|Brazil: Sao Paulo, Sao Jose do Rio Preto|2020-06-26
+OM932098.1|USA|USA|2022-01-26
+OY042247.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2023-01-04
+OY028559.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-09-13
+OY999917.1|United Kingdom|United Kingdom:England|2023-12-31
+OV678777.1|United Kingdom|United Kingdom:England|2022-01-03
+OM035213.1|USA|USA: New Jersey|2021-12-11
+OX018888.1|Denmark|Denmark:Midtjylland|2022-02-21
+OP014534.1|USA|USA: New Jersey|2022-06-30
+OY123225.1|Germany|Germany:Europe/Germany/Saxony|2022-03-30
+OY215698.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-06-30
+OV547963.1|United Kingdom|United Kingdom:England|2021-12-05
+OX642978.1|United Kingdom|United Kingdom:England|2020-11-24
+PQ158292.1|USA|USA|2024-07-05
+OP748553.1|Viet Nam|Viet Nam|2022-09-13
+OX623131.1|United Kingdom|United Kingdom:England|2020
+OP216413.1|USA|USA: IA|2021-08-31
+OX935209.1|United Kingdom|United Kingdom:England|2022-01-15
+ON947594.1|USA|USA: Louisiana, Caddo parish|2022-02-01
+OM953720.1|USA|USA: SC, BEAUFORT|2022-01-24
+MZ992939.1|USA|USA: Ohio|2021-08-03
+OX206535.1|Denmark|Denmark:Hovedstaden|2022-05-10
+OM521259.1|USA|USA: Delaware|2022-01-20
+OR435978.1|USA|USA: Louisiana, Caddo parish|2023-05-21
+OK125568.1|USA|USA: Florida|2021-07-24
+OW134673.1|United Kingdom|United Kingdom:Scotland|2022-02-25
+OX103252.1|United Kingdom|United Kingdom:Scotland|2022-06-09
+OM644726.1|USA|USA: California|2022-01-30
+OW022040.1|United Kingdom|United Kingdom:Scotland|2022-02-13
+OX585373.1|United Kingdom|United Kingdom:Wales|2021-07-14
+ON200309.1|USA|USA: Massachusetts|2022-03-27
+OM888255.1|USA|USA: Oklahoma, Yale|2022-01-23
+OU697584.1|United Kingdom|United Kingdom:Scotland|2021-09-02
+OM422511.1|USA|USA|2022-01-10
+OY171852.1|Germany|Germany:Europe/Germany/Saxony|2022-02-07
+OX896342.1|United Kingdom|United Kingdom:England|2020
+OU802731.1|United Kingdom|United Kingdom:England|2021-02-22
+OP026812.1|USA|USA: California|2022-07-07
+OU891249.1|United Kingdom|United Kingdom:England|2021-10-10
+OU809856.1|United Kingdom|United Kingdom:England|2021-04-23
+OP008396.1|USA|USA: Ohio|2022-06-26
+OY935940.1|United Kingdom|United Kingdom:England|2022-02-08
+OK152957.1|USA|USA: South Carolina|2021-08-25
+OU672174.1|United Kingdom|United Kingdom:England|2021-08-28
+OY300169.1|United Kingdom|United Kingdom:England|2022-07-09
+OU880234.1|United Kingdom|United Kingdom:England|2021-10-09
+OV825452.1|Denmark|Denmark:Hovedstaden|2021-10-27
+OV578359.1|United Kingdom|United Kingdom:England|2021-12-15
+OW994706.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-03-20
+OQ315462.1|USA|USA: Montana|2020-10-26
+OP886078.1|USA|USA: Massachusetts|2022-10-25
+OK411859.1|USA|USA: California|2021-08-26
+ON074013.1|USA|USA: Orange County, CA|2022-01-13
+OU801948.1|United Kingdom|United Kingdom:Scotland|2020-10-09
+OV990006.1|United Kingdom|United Kingdom:England|2022-02-10
+OX060613.1|United Kingdom|United Kingdom:England|2022-05-31
+ON692539.1|Kazakhstan|Kazakhstan: Almaty|2021-05
+OX490278.1|United Kingdom|United Kingdom:Northern_Ireland|2022-01-22
+OX186433.1|Denmark|Denmark:Sjaelland|2022-04-24
+OW155756.1|United Kingdom|United Kingdom:England|2022-03-02
+OV936342.1|United Kingdom|United Kingdom:England|2022-02-03
+ON249472.1|USA|USA: Georgia|2022-03-26
+OW807933.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-03-30
+OX351943.1|Switzerland|Switzerland:BE|2022-09-19
+PP177082.1|USA|USA|2023-12-07
+OV182625.1|United Kingdom|United Kingdom:England|2021-11-20
+OL542230.1|USA|USA|2021-09-04
+OX739597.1|United Kingdom|United Kingdom:England|2022-03-07
+OL549093.1|Austria|Austria: Upper Austria / Gmunden / Bad Goisern|2021-03-25
+OW960345.1|Germany|Germany:Europe/Germany/Saxony|2022-02-08
+OL818363.1|USA|USA: Massachusetts|2021-12-01
+OW127128.1|United Kingdom|United Kingdom:England|2022-02-23
+OX653624.1|United Kingdom|United Kingdom:England|2020-12-31
+OL478999.1|USA|USA: Oklahoma|2021-10-22
+OK308543.1|USA|USA: Utah|2021-08-28
+OM358606.1|USA|USA: Maryland|2022-01-03
+OP607103.1|France|France|2022-01-06
+OP520662.1|USA|USA: Indiana|2022-09-13
+OU993122.1|United Kingdom|United Kingdom:England|2021-10-25
+OX093193.1|Denmark|Denmark:Syddanmark|2022-03-15
+OM155807.1|USA|USA: South Carolina|2021-12-22
+OU876009.1|United Kingdom|United Kingdom:England|2021-10-09
+OU924487.1|Germany|Germany:Europe/Germany/Berlin|2021-08-20
+OP399193.1|USA|USA: Michigan|2022-08-25
+OM224809.1|USA|USA: South Carolina|2021-12-26
+OV622768.1|United Kingdom|United Kingdom:England|2021-12-16
+PP615464.1|USA|USA|2021-01-07
+OW203844.1|United Kingdom|United Kingdom:England|2022-03-07
+OX709039.1|United Kingdom|United Kingdom:England|2022-01-24
+OM747839.1|USA|USA|2022-02-04
+OL652415.1|USA|USA: Michigan|2021-11-09
+OW782949.1|Denmark|Denmark:Midtjylland|2022-01-14
+ON743392.1|USA|USA: Maryland|2022-05-28
+ON430734.1|France|France|2021-10-19
+OW858476.1|Germany|Germany:Europe/Germany/Saxony|2022-02-05
+OY128403.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-12-31
+OX573881.1|United Kingdom|United Kingdom:Wales|2021-01-05
+OK630582.1|USA|USA: Ohio|2021-09-28
+OW206487.1|United Kingdom|United Kingdom:England|2022-03-09
+OY560992.1|United Kingdom|United Kingdom:Wales|2022-03-01
+OY700392.1|United Kingdom|United Kingdom:England|2021-12-29
+OK572279.1|USA|USA: California|2021-10-12
+OW364810.1|Denmark|Denmark:Sjaelland|2021-08-19
+OY348973.1|United Kingdom|United Kingdom:England|2021-06-30
+OL400358.1|USA|USA: New York|2021-10-08
+OY162239.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-12-12
+OY477530.1|United Kingdom|United Kingdom:Wales|2021-10-04
+OK321670.1|USA|USA: Wisconsin|2021-08-26
+OP286146.1|USA|USA: Florida|2022-08-12
+OK203124.1|USA|USA: Arkansas|2021-08-21
+OU736602.1|Switzerland|Switzerland:GE|2021-08-24
+OY109707.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-04-18
+OL318064.1|USA|USA|2021-08-26
+OY426797.1|United Kingdom|United Kingdom:Wales|2021-10-11
+OW382098.1|Denmark|Denmark:Nordjylland|2021-09-20
+OV532388.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-12-10
+OR249986.1|USA|USA|2023-05-28
+OW321783.1|Slovakia|Slovakia|2022-03-16
+OV904197.1|Denmark|Denmark:Midtjylland|2021-05-31
+OV961969.1|United Kingdom|United Kingdom:England|2022-02-06
+OX811144.1|United Kingdom|United Kingdom:England|2022-12-29
+OQ457120.1|USA|USA: GA|2023-02-01
+OK612702.1|USA|USA: Wisconsin|2021-10-08
+OX023608.1|Denmark|Denmark:Hovedstaden|2022-02-19
+OY714431.1|United Kingdom|United Kingdom:England|2022-01-09
+OQ749590.1|Bahrain|Bahrain|2023-02-14
+OX776975.1|United Kingdom|United Kingdom:England|2021-08-24
+OX993473.1|United Kingdom|United Kingdom:England|2022-07-16
+OR994246.1|USA|USA: IA|2023-12-07
+OW672999.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-01-20
+ON642413.1|USA|USA: Texas|2022-05-09
+OQ295437.1|USA|USA: Georgia|2023-01-11
+OL903998.1|USA|USA: Washington,King County|2021-08-25
+OX049323.1|Denmark|Denmark:Hovedstaden|2022-03-04
+OU796334.1|United Kingdom|United Kingdom:England|2020-10-18
+OW420419.1|United Kingdom|United Kingdom:England|2022-03-21
+OX996483.1|United Kingdom|United Kingdom:England|2022-06-13
+OY563065.1|United Kingdom|United Kingdom:Wales|2022-04-04
+OQ900352.1|France|France|2021-03
+OM262037.1|USA|USA: Florida|2021-12-28
+OY617707.1|United Kingdom|United Kingdom:England|2021-02-16
+OV529597.1|United Kingdom|United Kingdom:England|2022-01-05
+OP013851.1|USA|USA: Arizona|2022-06-28
+PQ537699.1|USA|USA: Minnesota|2024-09-18
+OV511857.1|United Kingdom|United Kingdom:England|2021-12-11
+OY934245.1|United Kingdom|United Kingdom:England|2020
+OM561152.1|USA|USA: Wisconsin|2022-01-22
+OM325331.1|USA|USA: Massachusetts|2022-01-09
+OP241155.1|USA|USA: North Carolina|2022-08-03
+PP615956.1|USA|USA|2021-01-29
+OV112826.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-11-04
+OV650770.1|United Kingdom|United Kingdom:Scotland|2021-12-27
+PQ105242.1|China|China: Guangdong|2022-12-04
+OY673793.1|United Kingdom|United Kingdom:England|2022-02-02
+OQ734062.1|USA|USA: California|2023-03-22
+OL463624.1|USA|USA: Vermont|2021-11-04
+OK321926.1|USA|USA: Georgia|2021-08-28
+OL818646.1|USA|USA: Massachusetts|2021-11-30
+OM367689.1|USA|USA: Oregon|2022-01-05
+OU599115.1|United Kingdom|United Kingdom:Scotland|2021-08-17
+ON456849.1|USA|USA: Arizona, Navajo Co.|2020-05-20
+OL875580.1|USA|USA: California|2021-12-06
+OV683972.1|United Kingdom|United Kingdom:England|2022-01-01
+OQ638618.1|USA|USA|2022-11-04
+OU828207.1|United Kingdom|United Kingdom:England|2021-09-29
+OP224507.1|USA|USA: California|2022-07-29
+OU718541.1|United Kingdom|United Kingdom:England|2021-09-09
+OY687013.1|United Kingdom|United Kingdom:England|2022-02-06
+OV479150.1|Germany|Germany:Europe/Germany/Lower Saxony|2021-12-08
+OV922768.1|United Kingdom|United Kingdom:England|2022-02-03
+OX931653.1|United Kingdom|United Kingdom:England|2021-12-31
+OK544838.1|USA|USA: FL|2021-09-07
+OW556958.1|Germany|Germany:Europe/Germany/Brandenburg|2022-03-03
+OK130488.1|USA|USA: Alabama|2021-08-24
+OV337117.1|United Kingdom|United Kingdom:England|2021-12-27
+OV933004.1|United Kingdom|United Kingdom:Scotland|2022-02-04
+MZ811965.1|USA|USA: California|2021-08-05
+ON726193.1|USA|USA: Mississippi, Jackson|2021-12-27
+OL601578.1|Nigeria|Nigeria: Oyo|2021-01-07
+OL564453.1|USA|USA: California|2021-10-29
+MZ940062.1|USA|USA: New Jersey|2021-08-02
+OX052006.1|Denmark|Denmark:Syddanmark|2022-03-07
+OW307514.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2021-12-27
+OL892838.1|USA|USA: Michigan|2021-03-05
+OX841012.1|United Kingdom|United Kingdom:England|2021-08-27
+OW770318.1|Germany|Germany:Europe/Germany/Hesse|2022-01-17
+OP346523.1|USA|USA|2022-07-26
+OP857919.1|USA|USA: Texas|2022-10-31
+OY151531.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-02-07
+PQ862611.1|USA|USA: California|2024-11-11
+OU739915.1|United Kingdom|United Kingdom:England|2021-09-12
+OM430661.1|USA|USA: Wisconsin|2022-01-11
+ON782986.1|USA|USA|2022-05-23
+OP316676.1|USA|USA|2022-07-15
+OY788673.1|Denmark|Denmark|2023-07-10
+PQ370895.1|USA|USA: Washington, Clallam County|2022-07-07
+ON201721.1|USA|USA|2022-01-17
+OY062540.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-10-29
+OY521920.1|United Kingdom|United Kingdom:Wales|2022-01-08
+OK176468.1|USA|USA: Massachusetts|2021-09-09
+OW773047.1|Germany|Germany:Europe/Germany/Saxony|2022-01-13
+OY639144.1|United Kingdom|United Kingdom:England|2022-02-10
+OV791636.1|United Kingdom|United Kingdom:England|2022-01-19
+OV710214.1|United Kingdom|United Kingdom:England|2022-01-11
+OP704464.1|USA|USA: Nebraska|2020-12-19
+OX368924.1|United Kingdom|United Kingdom:England|2022-10-21
+OY042993.1|Germany|Germany:Europe/Germany/Lower Saxony|2023-01-06
+OV588336.1|United Kingdom|United Kingdom:England|2021-12-15
+OX106622.1|Denmark|Denmark:Hovedstaden|2022-03-24
+OK241044.1|USA|USA: Colorado|2021-04-30
+OY620154.1|United Kingdom|United Kingdom:England|2020-11-24
+ON001396.1|USA|USA: SD|2022-02-15
+OM225208.1|USA|USA: Maryland|2021-12-27
+PP351228.1|USA|USA|2023-12-07
+OY370887.1|United Kingdom|United Kingdom:Scotland|2020-04-28
+OW023837.1|United Kingdom|United Kingdom:England|2022-02-17
+OM052506.1|USA|USA: TN|2021-01-14
+ON823616.1|USA|USA: Washington|2022-06-02
+OY370155.1|United Kingdom|United Kingdom:Scotland|2022-07-09
+OX702783.1|United Kingdom|United Kingdom:England|2022-01-04
+MZ921468.1|USA|USA|2021-07-29
+OR886532.1|USA|USA|2023-09-12
+OY184968.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2023-01-10
+ON273371.1|France|France|2020-11-12
+OK139483.1|USA|USA: WY|2021-08-26
+OX230616.1|Denmark|Denmark:Syddanmark|2022-06-19
+OW613677.1|United Kingdom|United Kingdom:England|2022-04-11
+PP223972.1|USA|USA|2022-07-09
+OY707975.1|United Kingdom|United Kingdom:England|2021-12-22
+OX963797.1|Germany|Germany:Europe/Germany/Rhineland-Palatinate|2022-04-24
+OP285377.1|USA|USA: California|2022-08-10
+OY073621.1|Germany|Germany:Europe/Germany/Saxony|2022-01-25
+OV757268.1|United Kingdom|United Kingdom:England|2022-01-17
+OL478276.1|USA|USA: New York|2021-10-21
+OU858362.1|Slovakia|Slovakia|2021-09-11
+OX594899.1|United Kingdom|United Kingdom:England|2021-02-02
+OW480495.1|United Kingdom|United Kingdom:Scotland|2021-12-20
+OV335647.1|United Kingdom|United Kingdom:England|2021-11-27
+OQ248425.1|USA|USA: Minnesota|2022-12-27
+OU833715.1|United Kingdom|United Kingdom:England|2021-09-30
+OX380176.1|United Kingdom|United Kingdom:England|2022-11-14
+OX683166.1|United Kingdom|United Kingdom:England|2020-12-13
+OV248863.1|United Kingdom|United Kingdom:England|2021-11-21
+OP315385.1|Iraq|Iraq: Najaf|2022-02-28
+OX101941.1|United Kingdom|United Kingdom:Scotland|2022-06-08
+OY105971.1|Germany|Germany:Europe/Germany/Bavaria|2022-04-12
+OR883857.1|Russia|Russia|2023-08-18
+OQ196518.1|USA|USA: California|2022-12-23
+OW224052.1|United Kingdom|United Kingdom:Scotland|2022-03-07
+OM811131.1|USA|USA: Virginia|2022-02-11
+OV856468.1|Denmark|Denmark:Midtjylland|2021-11-24
+OM910503.2|USA|USA: Florida|2022-02-19
+OM481558.1|USA|USA|2022-01-12
+OR955962.1|USA|USA|2022-01-11
+OU864086.1|United Kingdom|United Kingdom:England|2021-10-06
+OY102093.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-11-28
+OP886143.1|USA|USA: Massachusetts|2022-10-28
+OU619330.1|United Kingdom|United Kingdom:England|2021-08-22
+OU928038.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-08-21
+OW158758.1|United Kingdom|United Kingdom:Scotland|2022-02-28
+OW329141.1|Denmark|Denmark:Hovedstaden|2021-08-19
+OW474881.1|United Kingdom|United Kingdom:England|2022-01-08
+OY862303.1|United Kingdom|United Kingdom:England|2021-10-11
+OK514369.1|USA|USA|2021-09-17
+OV736670.2|Switzerland|Switzerland:VD|2022-01-08
+OW279455.1|United Kingdom|United Kingdom:England|2022-03-15
+OX307962.1|Iceland|Iceland|2022-01-26
+OL789050.1|USA|USA: California|2021-11-27
+OV878204.1|United Kingdom|United Kingdom:England|2022-01-31
+OX117878.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-11-05
+OY035848.1|Germany|Germany:Europe/Germany/Bavaria|2022-10-07
+OU952965.1|United Kingdom|United Kingdom:England|2021-10-21
+OK563794.1|USA|USA: LA|2021-09-20
+OL579508.1|USA|USA: Ohio|2021-11-02
+OP274250.1|USA|USA|2022-06-18
+MZ938337.1|USA|USA: Florida|2021-08-04
+OV315644.1|United Kingdom|United Kingdom:England|2021-11-11
+OV360362.1|Germany|Germany:Europe/Germany/Hesse|2021-09-14
+OP316695.1|USA|USA|2022-08-04
+OW562864.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-03-04
+PQ994831.1|France|France|2021-12-20
+OP371951.1|USA|USA: West Virginia|2022-08-21
+OY084824.1|Germany|Germany:Europe/Germany/Bavaria|2022-07-27
+OX746699.1|United Kingdom|United Kingdom:England|2022-01-15
+OX907913.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-05-30
+OR272589.1|France|France|2022-07
+OU753790.1|Switzerland|Switzerland:ZH|2021-09-17
+ON173118.1|USA|USA|2021-11-27
+OX625591.1|United Kingdom|United Kingdom:England|2022-03-28
+OY789696.1|Denmark|Denmark:Nordjylland|2023-04-01
+OU736625.1|United Kingdom|United Kingdom:England|2021-09-12
+OK063776.1|USA|USA: California|2021-08-24
+OW158626.1|United Kingdom|United Kingdom:England|2022-03-02
+OU815232.1|United Kingdom|United Kingdom:England|2021-01-08
+OY232545.1|Germany|Germany:Europe/Germany/Saarland|2023-02-14
+OV225607.1|Germany|Germany:Europe/Germany/Berlin|2021-11-19
+OX835309.1|United Kingdom|United Kingdom:England|2023-02-10
+OV177656.1|Switzerland|Switzerland:FR|2021-11-19
+PP631317.1|USA|USA: Washington|2021-12-13
+OY028370.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-09-16
+OM760197.1|USA|USA: Massachusetts|2022-02-07
+OV598763.1|United Kingdom|United Kingdom:England|2021-12-18
+OV555484.1|United Kingdom|United Kingdom:England|2021-12-13
+OW618996.1|United Kingdom|United Kingdom:England|2022-04-14
+OU842438.1|United Kingdom|United Kingdom:England|2021-10-01
+OV473724.1|United Kingdom|United Kingdom:England|2021-12-06
+ON858954.1|USA|USA: IA|2022-05-26
+OX714773.1|United Kingdom|United Kingdom:England|2021-10-22
+OY834921.1|Denmark|Denmark:Syddanmark|2022-10-19
+OW496814.1|United Kingdom|United Kingdom:England|2022-03-18
+OY194235.1|Germany|Germany:Europe/Germany/Bavaria|2022-09-12
+OX948216.1|Germany|Germany:Europe/Germany/Saxony|2023-01-12
+OV382751.1|Germany|Germany:Europe/Germany/Bavaria|2021-09-28
+ON489969.1|USA|USA: Maryland|2022-04-24
+OV751046.1|United Kingdom|United Kingdom:England|2022-01-15
+OL750207.1|USA|USA: Massachusetts|2021-11-16
+BS011403.1|Japan|Japan:Aichi|2022-02-04
+ON267598.1|France|France|2022-01-28
+OK098187.1|USA|USA: Virginia|2021-08-16
+OM816402.1|USA|USA: Texas|2022-02-09
+OQ757134.1|USA|USA: Nebraska|2021-04-06
+OU601536.1|United Kingdom|United Kingdom:England|2021-08-19
+OZ047448.1|United Kingdom|United Kingdom:England|2022-03-25
+OP304452.1|USA|USA: Nevada|2022-08-12
+OY024244.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-09-12
+OP917619.1|USA|USA: California|2022-11-13
+OV571711.1|United Kingdom|United Kingdom:Scotland|2022-01-04
+OL479190.1|USA|USA: Texas|2021-10-22
+OX761833.1|United Kingdom|United Kingdom:England|2022-01-01
+OX836974.1|United Kingdom|United Kingdom:England|2022-09-09
+OK496039.1|USA|USA: Virginia|2021-09-10
+OY864285.1|United Kingdom|United Kingdom:England|2020-11-21
+OM725460.1|South Africa|South Africa|2020-10-28
+OW901352.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-03-03
+OP203245.1|USA|USA: North Carolina|2022-07-30
+ON871940.1|Kenya|Kenya|2021-12-20
+OL929249.1|USA|USA: New Jersey|2021-11-17
+ON741977.1|USA|USA: Florida|2022-05-31
+OP855102.1|USA|USA: Rhode Island|2022-11-04
+OX525632.1|United Kingdom|United Kingdom:Northern_Ireland|2021-09-19
+OV687734.1|United Kingdom|United Kingdom:England|2022-01-03
+OY290997.1|United Kingdom|United Kingdom:England|2023-04-26
+OK396589.1|USA|USA|2021-08-18
+OZ048601.1|United Kingdom|United Kingdom:Scotland|2022-03-28
+OW104370.1|United Kingdom|United Kingdom:England|2021-12-18
+OY852712.1|Denmark|Denmark:Hovedstaden|2022-09-26
+OK487172.1|USA|USA: VA|2021-08-25
+OX187339.1|Denmark|Denmark:Midtjylland|2022-04-26
+OY159267.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2023-03-22
+OY234077.1|Germany|Germany:Europe/Germany/Lower Saxony|2023-02-13
+OX252052.1|Denmark|Denmark:Hovedstaden|2022-04-13
+OM720639.1|USA|USA: Minnesota|2022-01-03
+ON695044.1|USA|USA: Texas|2022-05-25
+OM255350.1|USA|USA: Minnesota|2021-12-29
+OL642346.1|USA|USA: Kansas|2021-11-06
+OU659440.1|United Kingdom|United Kingdom:England|2021-08-29
+ON306262.1|USA|USA|2022-01-26
+OW248742.1|Denmark|Denmark:Midtjylland|2021-07-18
+ON433578.1|France|France|2021-11-22
+OV866376.1|United Kingdom|United Kingdom:England|2022-01-25
+OP383792.1|USA|USA: Texas|2022-08-19
+BS004116.1|Japan|Japan:Shizuoka, east|2022-03-08
+OL553748.1|USA|USA|2021-09-29
+MZ992516.1|USA|USA: Michigan|2021-08-10
+ON433118.1|France|France|2021-11-09
+OK410571.1|USA|USA: Idaho|2021-08-27
+OV952408.1|United Kingdom|United Kingdom:England|2022-02-05
+OP516779.1|USA|USA: Wisconsin, Fond Du Lac County|2022-04-28
+ON072061.1|USA|USA|2022-02-17
+PQ974226.1|France|France|2021-06-08
+OW206631.1|United Kingdom|United Kingdom:England|2022-03-07
+OV123510.1|United Kingdom|United Kingdom:England|2021-11-08
+OY256961.1|Germany|Germany:Europe/Germany/Saarland|2022-05-17
+OY743404.1|United Kingdom|United Kingdom:Scotland|2022-03-17
+PP142495.1|USA|USA|2021-08-12
+OY224514.1|Germany|Germany:Europe/Germany/Saxony-Anhalt|2022-01-19
+OM399776.1|USA|USA: North Carolina|2022-01-13
+OX694454.1|United Kingdom|United Kingdom:England|2021-12-29
+OK627971.1|USA|USA: Texas|2021-10-18
+OY171009.1|Germany|Germany:Europe/Germany/Bavaria|2022-05-02
+OK334043.1|USA|USA|2021-08-20
+OX662975.1|United Kingdom|United Kingdom:England|2022-03-22
+OP783123.1|USA|USA: Michigan|2022-10-24
+OX249194.1|United Kingdom|United Kingdom:Scotland|2022-07-01
+OQ766669.1|USA|USA: Nebraska|2022-06-22
+OL533244.1|USA|USA: Georgia|2021-07-23
+OV669582.1|United Kingdom|United Kingdom:England|2021-12-29
+OK007411.1|USA|USA: North Carolina|2021-08-06
+OK330767.1|USA|USA|2021-07-29
+OX776063.1|United Kingdom|United Kingdom:England|2022-03-10
+OY220935.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-06-20
+OW792459.1|Germany|Germany:Europe/Germany/Brandenburg|2022-02-04
+OX995584.1|United Kingdom|United Kingdom:England|2022-02-21
+OL876802.1|USA|USA|2021-12-06
+OX264735.1|United Kingdom|United Kingdom:England|2022-07-28
+OM851277.1|USA|USA|2022-01-31
+OW972968.1|United Kingdom|United Kingdom:Scotland|2022-05-10
+OL320168.1|USA|USA: Oklahoma, Tecumseh|2021-09-09
+PV357868.1|USA|USA: Michigan|2024-07-29
+OY174087.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-12-14
+OY705111.1|United Kingdom|United Kingdom:England|2022-02-16
+OP568765.1|USA|USA: Illinois|2022-09-15
+OQ639182.1|USA|USA|2022-12-05
+OW514164.1|United Kingdom|United Kingdom:England|2022-01-14
+OM623560.1|USA|USA: Massachusetts|2022-01-21
+MZ915277.1|USA|USA: Arizona, Maricopa|2021-03-12
+OY935622.1|United Kingdom|United Kingdom:England|2021-12-31
+ON197067.1|USA|USA: New Mexico|2022-01-31
+OW421907.1|United Kingdom|United Kingdom:England|2022-03-24
+PQ171541.1|USA|USA: Washington, Adams County|2021-08-11
+OV838975.1|United Kingdom|United Kingdom:Scotland|2022-01-25
+OL425377.1|USA|USA: Illinois|2021-09-26
+OY487259.1|United Kingdom|United Kingdom:Wales|2021-12-07
+OL446471.1|USA|USA: Maryland|2021-10-08
+OK224294.1|USA|USA: Puerto Rico|2021-08-30
+OX557883.1|United Kingdom|United Kingdom:Wales|2021-01-08
+OU914231.1|United Kingdom|United Kingdom:England|2021-10-09
+OV161346.1|United Kingdom|United Kingdom:Wales|2021-11-13
+OR311539.1|USA|USA|2020-07-13
+OW549994.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-02-24
+ON660057.1|USA|USA: California|2022-05-22
+OU865760.1|United Kingdom|United Kingdom:England|2021-10-03
+PQ126141.1|USA|USA: New York|2024-07-14
+OV219159.1|United Kingdom|United Kingdom:Scotland|2021-11-21
+OQ867693.1|USA|USA: Massachusetts|2023-04-12
+OV342895.1|Germany|Germany:Europe/Germany/Bavaria|2021-09-13
+OW158975.1|United Kingdom|United Kingdom:Scotland|2022-03-01
+OM173935.1|USA|USA: Tennessee|2021-12-23
+OY438077.1|United Kingdom|United Kingdom:Wales|2021-08-06
+OM344954.1|USA|USA: California|2022-01-10
+OL783372.1|USA|USA: Minnesota|2021-11-22
+OW601953.1|Denmark|Denmark:Syddanmark|2021-12-12
+OX197918.1|Denmark|Denmark:Midtjylland|2022-05-07
+OK141646.1|USA|USA: California|2021-08-19
+OY881726.1|United Kingdom|United Kingdom:England|2021-02-15
+OM720907.1|South Africa|South Africa|2021-04-26
+OM061296.1|USA|USA: Minnesota|2021-12-10
+OM616130.1|USA|USA: FL|2022-01-08
+OL500629.1|USA|USA: New Jersey|2021-10-24
+OQ524504.1|Brazil|Brazil|2022-01-13
+OR318845.1|USA|USA|2021-11-01
+OU637062.1|United Kingdom|United Kingdom:England|2021-08-22
+OW155628.1|United Kingdom|United Kingdom:England|2022-03-02
+OW206274.1|United Kingdom|United Kingdom:England|2022-03-07
+ON680290.1|USA|USA: New York|2022-05-16
+OQ792725.1|USA|USA: Michigan|2022-12-24
+OX794758.1|United Kingdom|United Kingdom:England|2022-06-10
+OX778258.1|United Kingdom|United Kingdom:England|2022-01-03
+OW827099.1|United Kingdom|United Kingdom:England|2022-04-25
+OY201962.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-05-07
+OM232619.1|USA|USA: Washington|2021-12-27
+MZ817688.1|USA|USA|2021-07-30
+OM183436.1|USA|USA: Massachusetts|2021-12-29
+OX374940.1|United Kingdom|United Kingdom:England|2022-11-03
+OV518406.1|United Kingdom|United Kingdom:England|2021-12-10
+OK011025.1|USA|USA: California|2021-08-07
+PP326331.1|USA|USA: Texas|2024-01-21
+OX307829.1|Iceland|Iceland|2021-12-28
+OM174031.1|USA|USA: Pennsylvania|2021-12-23
+OK313860.1|USA|USA|2021-07-26
+OX759465.1|United Kingdom|United Kingdom:England|2020
+OW768530.1|Denmark|Denmark:Sjaelland|2022-01-07
+OU548997.1|United Kingdom|United Kingdom:England|2021-08-09
+OM389334.1|USA|USA: Arkansas|2021-12-29
+OY539064.1|United Kingdom|United Kingdom:Wales|2021-11-02
+OV774975.1|United Kingdom|United Kingdom:England|2022-01-07
+PP788835.1|USA|USA: Illinois, Chicago|2024-04-14
+OU735089.1|Switzerland|Switzerland:SG|2021-09-08
+OP816407.1|USA|USA: Pennsylvania|2022-10-31
+OX309913.1|Iceland|Iceland|2022-01-26
+OL859858.1|USA|USA: Nebraska|2021-11-19
+OW215483.1|United Kingdom|United Kingdom:Scotland|2022-03-08
+MZ990656.1|USA|USA: Georgia|2021-08-09
+ON607545.1|USA|USA: Delaware|2022-05-10
+OM042239.1|USA|USA: North Carolina|2021-12-13
+OL896178.1|USA|USA: Indiana|2021-11-22
+PQ979976.1|France|France|2021-08-10
+OU850195.1|United Kingdom|United Kingdom:England|2021-10-03
+OL936073.1|USA|USA: Minnesota|2021-12-03
+OW664363.1|Germany|Germany:Europe/Germany/Saxony|2022-04-04
+OR313786.1|USA|USA|2021-09-20
+OK327569.1|USA|USA: Texas|2021-09-19
+OM288287.1|USA|USA: Minnesota|2021-12-30
+OW009426.1|United Kingdom|United Kingdom:England|2022-02-14
+PP189343.1|USA|USA: New Jersey|2024-01-08
+OL876307.1|USA|USA: Minnesota|2021-11-29
+OK397367.1|USA|USA|2021-09-13
+OV385954.2|Switzerland|Switzerland:SG|2021-12-17
+OZ018730.1|United Kingdom|United Kingdom:England|2022-03-28
+OM698090.1|USA|USA: New York|2022-02-04
+OY990618.1|United Kingdom|United Kingdom:England|2023-12-18
+OX852431.1|United Kingdom|United Kingdom:England|2020-02-03
+ON596761.1|USA|USA|2021-12-29
+OV415535.1|United Kingdom|United Kingdom:England|2021-12-03
+ON503108.1|USA|USA: California|2022-04-23
+ON274412.1|France|France|2020-10-15
+OL637860.1|USA|USA: Massachusetts|2021-11-15
+ON018220.1|USA|USA: South Carolina|2022-03-07
+OL406603.1|USA|USA: Massachusetts|2021-10-29
+OM621304.1|USA|USA: California|2022-01-30
+OM861732.1|USA|USA: California|2022-02-16
+PQ978752.1|France|France|2021-07-27
+OW975138.1|United Kingdom|United Kingdom:England|2022-03-30
+OW546212.1|Denmark|Denmark:Nordjylland|2021-11-19
+OX723925.1|United Kingdom|United Kingdom:England|2022-01-18
+OX104369.1|Denmark|Denmark:Sjaelland|2022-03-24
+OQ577480.1|USA|USA: North Carolina|2023-02-14
+OW810296.1|Germany|Germany:Europe/Germany/Saxony|2022-03-27
+OP294688.2|USA|USA|2022-07-02
+OP646241.1|USA|USA: ND|2022-08-24
+PP436222.1|USA|USA: New Jersey|2024-02-16
+OQ466819.1|USA|USA: New Jersey|2023-02-02
+ON240179.2|USA|USA|2022-01-27
+OP111253.1|USA|USA: California|2022-07-08
+OR302698.1|USA|USA|2020-06-20
+PP184376.1|USA|USA|2021-12-31
+OW061593.1|United Kingdom|United Kingdom:Scotland|2022-02-15
+OW343241.1|Denmark|Denmark:Midtjylland|2021-08-24
+OK370542.1|USA|USA: Washington|2021-09-15
+OW182499.1|United Kingdom|United Kingdom:England|2022-03-05
+OV701866.1|United Kingdom|United Kingdom:England|2022-01-06
+OV603249.1|United Kingdom|United Kingdom:England|2022-01-07
+ON769212.1|USA|USA: California|2022-05-24
+OV246347.1|Germany|Germany:Europe/Germany/Saxony|2021-11-25
+OW371918.1|Denmark|Denmark:Hovedstaden|2021-08-30
+PP605942.1|USA|USA|2021-02-27
+OL383104.1|USA|USA: Idaho|2021-09-30
+OQ031857.1|USA|USA: Massachusetts|2022-12-03
+OW200786.1|United Kingdom|United Kingdom:England|2022-03-07
+PV452205.1|USA|USA: Virginia|2023-08-28
+OY985492.1|Denmark|Denmark|2023-11-27
+OV687818.1|United Kingdom|United Kingdom:England|2022-01-06
+OW218685.1|United Kingdom|United Kingdom:Scotland|2022-03-07
+OW019550.1|United Kingdom|United Kingdom:Wales|2022-02-12
+PQ170234.1|USA|USA: Washington, Spokane County|2021-08-07
+ON044093.1|USA|USA: Vermont|2022-03-08
+OV737199.2|Switzerland|Switzerland:BL|2022-01-08
+OM718580.1|USA|USA: North Carolina|2022-01-24
+OL325699.1|USA|USA: Missouri|2021-10-08
+PP885612.1|USA|USA|2024-05-20
+OV509074.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-11-17
+OY779782.1|Denmark|Denmark|2023-08-21
+OY344372.1|United Kingdom|United Kingdom:England|2021-10-02
+ON467881.1|USA|USA: California|2022-04-28
+OR752842.1|USA|USA: Michigan|2023-09-14
+OX665125.1|United Kingdom|United Kingdom:England|2021-01-22
+OW445195.1|Denmark|Denmark:Hovedstaden|2021-10-14
+OX908151.1|United Kingdom|United Kingdom:England|2022-03-29
+OW594225.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-02-24
+OL892506.1|USA|USA: Michigan|2021-02-25
+OK034397.1|USA|USA: Massachusetts|2021-08-27
+OW235043.1|United Kingdom|United Kingdom:England|2022-03-09
+OV853526.1|Denmark|Denmark:Hovedstaden|2021-11-18
+OX051615.1|Denmark|Denmark:Midtjylland|2022-03-05
+OW260769.1|United Kingdom|United Kingdom:England|2022-03-13
+OV782280.1|United Kingdom|United Kingdom:England|2022-01-21
+OY308993.1|United Kingdom|United Kingdom:England|2022-07-08
+OY792582.1|Denmark|Denmark:Nordjylland|2023-04-26
+OX016684.1|Denmark|Denmark:Sjaelland|2022-02-24
+PP540758.1|USA|USA|2023-12-31
+OV525714.1|United Kingdom|United Kingdom:England|2021-12-10
+OY830138.1|Denmark|Denmark:Sjaelland|2022-10-27
+ON289019.1|France|France|2021-01-15
+PP351288.1|USA|USA|2023-12-08
+OL881610.1|USA|USA: Ohio|2021-11-29
+OM585107.1|USA|USA: Arkansas|2022-01-21
+OY477636.1|United Kingdom|United Kingdom:Wales|2022-02-10
+OR799738.1|USA|USA: Minnesota|2023-10-21
+OW013053.1|United Kingdom|United Kingdom:England|2022-02-16
+OW768461.1|Denmark|Denmark:Hovedstaden|2022-01-06
+OY908687.1|United Kingdom|United Kingdom:England|2022-03-16
+OW380432.1|Denmark|Denmark:Hovedstaden|2021-09-12
+ON503818.1|USA|USA: Illinois|2022-04-25
+OX556133.1|United Kingdom|United Kingdom:Wales|2020-11-08
+OY250850.1|Germany|Germany:Europe/Germany/Bremen|2022-08-25
+OU846641.1|United Kingdom|United Kingdom:England|2021-10-04
+OW655715.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-04-04
+OY614289.1|United Kingdom|United Kingdom:England|2021-01-08
+OX684279.1|United Kingdom|United Kingdom:England|2020-10-14
+ON516935.1|USA|USA: Arizona, Pima|2021-08-04
+OU862184.1|United Kingdom|United Kingdom:England|2021-09-27
+OV410233.1|United Kingdom|United Kingdom:England|2021-12-29
+OM573645.1|USA|USA: Texas|2022-01-27
+OK308461.1|USA|USA: Michigan|2021-08-30
+OK638377.1|USA|USA|2021-10-04
+OX329352.1|Denmark|Denmark:Midtjylland|2022-08-30
+OQ313621.1|USA|USA: Montana|2022-01-25
+OU784070.1|United Kingdom|United Kingdom:England|2021-09-21
+OY245345.1|Germany|Germany:Europe/Germany/Saxony|2022-02-24
+OW564209.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-02-17
+OW312609.1|Germany|Germany:Europe/Germany/Bremen|2022-01-05
+OK494517.1|USA|USA: Texas|2021-09-13
+OW494325.1|United Kingdom|United Kingdom:Scotland|2022-03-25
+ON343798.1|USA|USA|2021-12-13
+OV797027.1|United Kingdom|United Kingdom:England|2022-01-21
+OX108987.1|Denmark|Denmark:Hovedstaden|2022-03-24
+OM758942.1|USA|USA: California|2022-02-08
+OM625677.1|USA|USA: New Jersey|2022-01-25
+OV453246.2|Switzerland|Switzerland:SH|2021-12-17
+OM015142.1|USA|USA|2021-12-04
+OX663613.1|United Kingdom|United Kingdom:England|2021-12-09
+OW686999.1|United Kingdom|United Kingdom:England|2022-04-20
+OX490610.1|United Kingdom|United Kingdom:Northern_Ireland|2022-01-23
+OQ098369.1|USA|USA|2021-09-20
+OW120574.1|Slovakia|Slovakia|2022-01-27
+OY073731.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-04-05
+OV155455.1|United Kingdom|United Kingdom:England|2021-11-15
+OL645064.1|USA|USA: New Jersey|2021-11-10
+OV968103.1|United Kingdom|United Kingdom:England|2022-02-08
+OX892745.1|United Kingdom|United Kingdom:England|2022-03-17
+OY360617.1|United Kingdom|United Kingdom:England|2021-07-06
+OY798021.1|Denmark|Denmark:Midtjylland|2023-02-01
+OP567263.1|USA|USA|2022-08-11
+OW290017.1|United Kingdom|United Kingdom:England|2022-03-17
+OX651802.1|United Kingdom|United Kingdom:England|2022-08-16
+OV829990.1|Denmark|Denmark:Hovedstaden|2021-07-30
+OV113540.1|United Kingdom|United Kingdom:England|2021-11-20
+OY199897.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-09-09
+OR745178.1|USA|USA|2023-10-11
+OV884312.1|Denmark|Denmark:Hovedstaden|2021-12-05
+OV334061.1|United Kingdom|United Kingdom:England|2021-11-30
+OV779875.1|United Kingdom|United Kingdom:England|2022-01-19
+OY940776.1|United Kingdom|United Kingdom:England|2020-03-23
+ON359725.1|USA|USA: AR|2022-01-24
+PQ126093.1|USA|USA: California|2024-07-14
+OW467012.1|United Kingdom|United Kingdom:England|2022-01-09
+OX470435.1|United Kingdom|United Kingdom:England|2020-12-20
+OX726099.1|United Kingdom|United Kingdom:England|2022-06-02
+OZ054921.1|Denmark|Denmark|2024-03-04
+OW659145.1|Germany|Germany:Europe/Germany/Rhineland-Palatinate|2022-04-09
+OW780608.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-02-01
+PQ023906.1|USA|USA: New Jersey|2023-10-04
+OY987598.1|United Kingdom|United Kingdom:England|2022-04-03
+OV683277.1|United Kingdom|United Kingdom:England|2022-01-08
+OR585375.1|USA|USA|2021-12
+ON503379.1|USA|USA: Illinois|2022-04-24
+OY937590.1|United Kingdom|United Kingdom:Wales|2022-03-13
+OM661632.1|USA|USA: Alabama|2022-01-21
+OY143181.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-05-02
+PP023585.1|USA|USA|2023-11-14
+ON772779.1|USA|USA: Virginia|2022-06-03
+OV747240.1|United Kingdom|United Kingdom:England|2022-01-14
+OW296843.1|Germany|Germany:Europe/Germany/Brandenburg|2022-01-14
+OK541417.1|USA|USA: South Carolina|2021-09-18
+OL490219.1|USA|USA: New York|2021-10-29
+OX121889.1|Denmark|Denmark:Nordjylland|2022-03-20
+OM990011.1|USA|USA: Arizona|2022-03-02
+OV292289.1|United Kingdom|United Kingdom:England|2021-11-28
+OX694778.1|United Kingdom|United Kingdom:England|2020
+OY203261.1|Germany|Germany:Europe/Germany/Saxony|2022-06-29
+OR302842.1|USA|USA|2021-09-26
+ON547516.1|USA|USA: Oklahoma, N/A|2022-01-19
+OY140548.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-07-01
+PP921591.1|USA|USA|2024-05-27
+OL758474.1|USA|USA: Connecticut|2021-11-22
+OQ237687.1|USA|USA: California|2022-12-28
+PV169501.1|USA|USA: South Dakota|2025-01-16
+OW350695.1|United Kingdom|United Kingdom:England|2022-03-19
+OW282914.1|United Kingdom|United Kingdom:England|2022-03-15
+BS013622.1|Japan|Japan:Shiga|2022-07-05
+OW468827.1|United Kingdom|United Kingdom:Scotland|2021-12-16
+OK403804.1|USA|USA: Oklahoma|2021-08-24
+OW419815.1|United Kingdom|United Kingdom:England|2022-03-27
+OL921357.1|USA|USA: Minnesota|2021-11-09
+OV321199.1|United Kingdom|United Kingdom:England|2021-11-28
+OK546984.1|USA|USA: California,San Diego|2020-12-23
+OY797409.1|Denmark|Denmark:Midtjylland|2023-01-31
+OR215608.1|USA|USA|2022-11-28
+OK602494.1|USA|USA: Wisconsin|2021-09-21
+OM562880.1|USA|USA: FL|2021-12-27
+PQ029727.1|USA|USA: California|2024-06-18
+OX379669.1|United Kingdom|United Kingdom:Scotland|2022-11-07
+OY879675.1|United Kingdom|United Kingdom:England|2021-11-28
+OV490657.1|United Kingdom|United Kingdom:England|2021-12-07
+MZ577896.1|India|India|2021-04-29
+OR322167.1|France|France|2020-08
+OX415948.1|United Kingdom|United Kingdom:England|2023-01-06
+ON656639.1|USA|USA: Oregon|2022-05-16
+OW510127.1|United Kingdom|United Kingdom:Northern_Ireland|2022-03-01
+OV461987.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-12-18
+OW047579.1|Slovakia|Slovakia|2022-01-04
+OX046042.1|Denmark|Denmark:Hovedstaden|2022-03-05
+OK527847.1|USA|USA|2021-08-10
+OL594394.1|USA|USA: New Hampshire|2021-11-03
+OY158977.1|Germany|Germany:Europe/Germany/Saxony|2023-01-03
+OU777759.1|United Kingdom|United Kingdom:England|2021-09-23
+PQ158296.1|USA|USA|2024-07-04
+OL928087.1|USA|USA: Florida|2021-11-09
+OW772163.1|Denmark|Denmark:Sjaelland|2022-01-14
+OP857456.1|USA|USA|2022-10-18
+ON941597.1|USA|USA: California|2022-06-23
+OV307277.1|United Kingdom|United Kingdom:England|2021-12-02
+OY366668.1|United Kingdom|United Kingdom:Scotland|2022-01-19
+OM704037.1|USA|USA: New Mexico|2022-02-02
+OR618606.1|USA|USA: New York|2023-09-14
+OM013084.1|USA|USA: California|2021-12-16
+ON861616.1|USA|USA: Louisiana|2022-06-16
+OM518718.1|USA|USA: Arizona|2022-01-17
+OP576818.1|USA|USA: Massachusetts|2022-09-18
+OW105200.1|United Kingdom|United Kingdom:England|2021-12-31
+OV799778.1|United Kingdom|United Kingdom:England|2022-01-19
+OL846025.1|USA|USA: Texas|2021-08-31
+OU565410.1|Germany|Germany:Europe/Germany/Brandenburg|2021-08-04
+PP824434.1|USA|USA|2021-12-29
+OX399149.1|United Kingdom|United Kingdom:England|2022-12-19
+OW030551.1|United Kingdom|United Kingdom:England|2022-02-16
+OW439955.1|Denmark|Denmark:Syddanmark|2021-10-11
+MZ896424.1|USA|USA: Minnesota|2021-08-08
+OL784516.1|USA|USA: New York|2021-11-26
+OV753186.1|United Kingdom|United Kingdom:England|2022-01-17
+OY724777.1|United Kingdom|United Kingdom:Scotland|2022-03-16
+OW693773.1|United Kingdom|United Kingdom:Scotland|2022-04-16
+ON570854.1|USA|USA: South Carolina|2022-05-07
+OX050429.1|Denmark|Denmark:Hovedstaden|2022-03-13
+OK142672.1|USA|USA: Arkansas|2021-09-01
+OU965569.1|Germany|Germany:Europe/Germany/Saxony|2021-10-07
+PP389220.1|USA|USA: New York|2024-02-19
+OX926312.1|United Kingdom|United Kingdom:England|2022-02-22
+ON451974.1|USA|USA: Ohio|2022-04-18
+OY257909.1|Germany|Germany:Europe/Germany/Rhineland-Palatinate|2022-07-09
+OY341530.1|United Kingdom|United Kingdom:England|2021-10-04
+OX710759.1|United Kingdom|United Kingdom:England|2022-03-09
+OQ284532.1|USA|USA: Vermont|2022-11-02
+OW635155.1|Germany|Germany:Europe/Germany/Bavaria|2022-03-18
+OY308982.1|United Kingdom|United Kingdom:England|2021-12-21
+ON923189.2|USA|USA|2022-06-06
+OW412617.1|United Kingdom|United Kingdom:England|2022-03-25
+OZ035161.1|Switzerland|Switzerland:GE|2024-04-08
+OQ757104.1|USA|USA: Nebraska|2021-05-14
+OY594245.1|United Kingdom|United Kingdom:Wales|2021-12-10
+OK454057.1|USA|USA: New York|2021-09-16
+OP262647.1|USA|USA: New Jersey|2022-08-04
+OM761368.1|USA|USA: Colorado|2022-01-27
+OU916531.1|United Kingdom|United Kingdom:England|2021-10-18
+OY884546.1|United Kingdom|United Kingdom:Wales|2021-12-19
+OK590641.1|USA|USA|2021-09-20
+OK102285.1|USA|USA: California|2021-08-21
+OX970150.1|United Kingdom|United Kingdom:England|2021-08-08
+OY899766.1|United Kingdom|United Kingdom:England|2021-11-29
+OP283015.1|USA|USA: New York|2022-08-07
+OW330721.1|United Kingdom|United Kingdom:England|2022-03-18
+OR275009.1|France|France|2022-05
+OX582294.1|United Kingdom|United Kingdom:Wales|2020-12-16
+OP315999.1|USA|USA|2022-07-25
+OL805286.1|USA|USA: Ohio|2021-11-26
+OW057817.1|United Kingdom|United Kingdom:England|2022-02-21
+OX237387.1|Denmark|Denmark:Hovedstaden|2022-07-09
+OW346781.1|United Kingdom|United Kingdom:Scotland|2022-03-17
+OK104227.1|USA|USA: Virginia|2021-08
+OY518809.1|United Kingdom|United Kingdom:Wales|2021-11-01
+PP717389.1|USA|USA: California|2024-02-13
+OW074274.1|United Kingdom|United Kingdom:England|2022-02-23
+OW409491.1|United Kingdom|United Kingdom:England|2022-03-25
+OY495764.1|United Kingdom|United Kingdom:Wales|2021-11-02
+OW615482.1|Denmark|Denmark:Hovedstaden|2021-12-02
+OX363991.1|United Kingdom|United Kingdom:England|2022-10-14
+PP250962.1|USA|USA|2022-08-23
+OY847899.1|United Kingdom|United Kingdom:England|2023-10-31
+OP411619.1|USA|USA: Pennsylvania|2022-08-27
+OY442158.1|United Kingdom|United Kingdom:Wales|2022-03-16
+ON883002.1|USA|USA: Florida|2022-06-11
+OW631153.1|Denmark|Denmark:Hovedstaden|2021-12-06
+PQ301138.1|USA|USA: Illinois, Chicago|2024-08-01
+PQ287401.1|USA|USA: Pennsylvania, Philadelphia|2024-07-15
+OV739895.1|United Kingdom|United Kingdom:England|2022-01-15
+OL865658.1|USA|USA: New York|2021-11-25
+ON126169.1|USA|USA: MS|2022-01-04
+OY308564.1|United Kingdom|United Kingdom:England|2021-02-14
+ON268927.1|France|France|2021-11-26
+OY975693.1|United Kingdom|United Kingdom:England|2020-03-30
+OW509720.1|United Kingdom|United Kingdom:Northern_Ireland|2022-03-15
+OV203469.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2021-11-30
+OV904135.1|Denmark|Denmark:Hovedstaden|2021-06-14
+OP367571.1|USA|USA: New Jersey|2022-08-21
+OY964344.1|United Kingdom|United Kingdom:England|2021-08-25
+ON947208.1|USA|USA: Louisiana, Caddo parish|2022-02-03
+OL304203.1|USA|USA: Minnesota|2021-10-10
+OU589699.1|United Kingdom|United Kingdom:England|2021-08-16
+OP158932.1|USA|USA: IA|2021-08-18
+OV676629.1|United Kingdom|United Kingdom:Scotland|2022-01-03
+OV697184.1|United Kingdom|United Kingdom:England|2022-01-09
+ON721051.1|USA|USA: Ohio|2022-05-31
+OV784993.1|United Kingdom|United Kingdom:Scotland|2022-01-19
+OX226476.1|Denmark|Denmark:Midtjylland|2022-06-20
+OK599303.1|USA|USA: Texas|2021-09-15
+OX609461.1|United Kingdom|United Kingdom:England|2020-11-04
+ON674146.1|USA|USA: Pennsylvania|2022-05-22
+OK231526.1|USA|USA: Maryland|2021-06-02
+OP489778.1|USA|USA: Florida|2022-09-06
+OY488135.1|United Kingdom|United Kingdom:Wales|2021-12-03
+OP553568.1|USA|USA: Pennsylvania|2022-09-14
+OX375978.1|Switzerland|Switzerland:LU|2022-11-09
+OR457155.1|USA|USA|2023-07-03
+PQ525212.1|USA|USA: Pennsylvania|2024-10-17
+OX248692.1|United Kingdom|United Kingdom:Scotland|2022-07-15
+OP292135.1|USA|USA: Minnesota|2022-08-14
+OV281893.1|United Kingdom|United Kingdom:England|2021-11-26
+PP000771.1|Bahrain|Bahrain|2023-07-03
+OY664041.1|United Kingdom|United Kingdom:England|2022-01-31
+PP203770.1|USA|USA|2023-12-01
+OR154224.1|Mexico|Mexico|2022-07-10
+OK441197.1|USA|USA: Massachusetts|2021-10-01
+OV485682.1|United Kingdom|United Kingdom:England|2021-12-07
+OM726684.1|USA|USA: California|2022-02-07
+OQ581938.1|USA|USA|2023-02-15
+PP613989.1|USA|USA|2021-05-11
+OY155297.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-11-04
+OX790652.1|United Kingdom|United Kingdom:England|2022-07-17
+OU577646.1|United Kingdom|United Kingdom:England|2021-08-12
+OV487440.1|United Kingdom|United Kingdom:England|2021-12-06
+OW806302.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-03-30
+OK159242.1|USA|USA: Illinois|2021-08-28
+PP074054.1|USA|USA: Minnesota|2023-12-11
+OM231738.1|USA|USA: California|2021-12-27
+ON431057.1|France|France|2021-10-26
+ON731184.1|USA|USA: South Carolina|2022-05-20
+OU851501.1|United Kingdom|United Kingdom:England|2021-10-03
+OY135778.1|Germany|Germany:Europe/Germany/Saxony-Anhalt|2021-12-23
+OV309267.1|Germany|Germany:Europe/Germany/Hamburg|2021-09-04
+OV512631.1|United Kingdom|United Kingdom:England|2021-12-07
+OU980291.1|United Kingdom|United Kingdom:England|2021-10-23
+OY575324.1|United Kingdom|United Kingdom:Wales|2021-09-29
+OV773173.1|United Kingdom|United Kingdom:England|2022-01-19
+OU598470.1|United Kingdom|United Kingdom:England|2021-08-20
+OW517497.1|United Kingdom|United Kingdom:Scotland|2021-09-25
+OX169433.1|Denmark|Denmark:Midtjylland|2022-04-12
+OX861252.1|United Kingdom|United Kingdom:England|2022-01-24
+PQ724759.1|USA|USA: California|2024-09-26
+OL745605.1|USA|USA: California|2021-11-30
+OX938914.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-04-25
+OW575621.1|Slovakia|Slovakia|2022-03-31
+PV004275.1|USA|USA: New York|2022-01-07
+OQ601797.1|USA|USA|2022-11-12
+OU762206.1|United Kingdom|United Kingdom:England|2021-09-17
+OX500181.1|United Kingdom|United Kingdom:Northern_Ireland|2022-03-30
+OV642437.1|United Kingdom|United Kingdom:Scotland|2021-12-24
+OY779383.1|Denmark|Denmark|2022-10-10
+OW256960.1|United Kingdom|United Kingdom:England|2022-03-13
+PP896982.1|USA|USA|2024-04-11
+OV635633.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2021-12-16
+OX232664.1|United Kingdom|United Kingdom:England|2022-07-04
+OY703649.1|United Kingdom|United Kingdom:England|2022-01-04
+OW129986.1|United Kingdom|United Kingdom:England|2022-02-24
+OY570498.1|United Kingdom|United Kingdom:Wales|2022-01-13
+OL983507.1|USA|USA: Michigan|2021-08-19
+OR916931.1|USA|USA: Illinois|2023-11-20
+OM282267.1|USA|USA|2021-12-26
+OV812598.1|United Kingdom|United Kingdom:England|2022-01-24
+OW475782.1|United Kingdom|United Kingdom:England|2022-03-24
+OW955245.2|Denmark|Denmark:Hovedstaden|2022-01-22
+OX571875.1|United Kingdom|United Kingdom:Wales|2020-10-24
+OZ226980.1|Denmark|Denmark:Hovedstaden|2022-10-30
+OX937854.1|United Kingdom|United Kingdom:England|2022-01-02
+ON541234.1|USA|USA: Arizona, Pima|2022-01-05
+OM044171.1|USA|USA: FL|2021-12-15
+OQ265300.1|USA|USA: Nevada|2022-12-27
+ON590783.1|USA|USA: Florida|2022-05-10
+OU629613.1|United Kingdom|United Kingdom:England|2021-08-24
+PV569280.1|USA|USA: New York|2025-04-06
+OP440221.1|USA|USA|2022-09-01
+OL645574.1|USA|USA: Pennsylvania|2021-11-10
+OW495378.1|United Kingdom|United Kingdom:Scotland|2022-03-22
+OX554654.1|United Kingdom|United Kingdom:Wales|2021-07-17
+OM053290.1|USA|USA|2021-12-03
+OW957167.2|Denmark|Denmark:Syddanmark|2022-01-23
+OW555404.1|Denmark|Denmark:Syddanmark|2021-11-20
+OW159294.1|United Kingdom|United Kingdom:Scotland|2022-03-02
+OQ890292.1|France|France|2023-01
+OW379614.1|Denmark|Denmark:Hovedstaden|2021-09-11
+OM968812.1|USA|USA: Tennessee|2022-02-22
+MZ920222.1|USA|USA: Pennsylvania|2021-08-10
+OY965010.1|United Kingdom|United Kingdom:England|2021-09-04
+OU818415.1|United Kingdom|United Kingdom:England|2021-09-27
+OX601083.1|United Kingdom|United Kingdom:England|2020
+PQ127067.1|Russia|Russia: Primorsky Krai, Vladivostok|2024-03-26
+OP450430.1|USA|USA: Minnesota|2022-09-04
+OU903249.1|United Kingdom|United Kingdom:England|2021-10-18
+OU767531.1|United Kingdom|United Kingdom:England|2021-09-19
+OY965387.1|United Kingdom|United Kingdom:England|2020
+OL546912.1|USA|USA: Colorado|2021-11-05
+OP171402.1|USA|USA: California|2022-07-19
+OP839264.1|USA|USA|2022-10-06
+OM843330.1|Bahrain|Bahrain|2022-02-16
+OX113621.1|Germany|Germany:Europe/Germany/Hamburg|2021-10-29
+OY682654.1|United Kingdom|United Kingdom:England|2022-02-22
+OU635118.1|United Kingdom|United Kingdom:England|2021-08-25
+OU680806.1|United Kingdom|United Kingdom:Scotland|2021-09-01
+PP042228.1|USA|USA|2023-06-02
+OK282668.1|USA|USA: District of Columbia|2021-09-10
+OU565666.1|Germany|Germany:Europe/Germany/Berlin|2021-07-31
+OW823274.1|United Kingdom|United Kingdom:Scotland|2022-04-23
+ON817888.1|USA|USA: New Jersey|2022-06-01
+OX341406.1|United Kingdom|United Kingdom:England|2022-09-13
+OM903394.1|USA|USA: Massachusetts|2022-02-17
+OY181546.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-12-08
+ON327615.1|USA|USA|2021-12-26
+OV062031.1|United Kingdom|United Kingdom:England|2021-11-07
+OV098949.1|United Kingdom|United Kingdom:England|2021-11-07
+OW595833.1|Denmark|Denmark:Midtjylland|2021-12-09
+OV236380.1|United Kingdom|United Kingdom:England|2021-11-23
+OY317491.1|United Kingdom|United Kingdom:England|2022-02-13
+OV081599.1|United Kingdom|United Kingdom:England|2020
+OL504443.1|USA|USA: Ohio|2021-10-30
+OV433661.1|United Kingdom|United Kingdom:England|2021-12-04
+OU991415.1|United Kingdom|United Kingdom:England|2021-10-26
+OR300736.1|USA|USA|2020-12-30
+ON612516.1|USA|USA: New Mexico|2020-05-03
+ON833633.1|USA|USA|2021-09
+OL801976.1|USA|USA: Michigan|2021-07-27
+OY093181.1|Germany|Germany:Europe/Germany/Baden-Wurttemberg|2022-07-15
+OX625142.1|United Kingdom|United Kingdom:England|2021-07-09
+OV897297.1|United Kingdom|United Kingdom:England|2022-02-01
+OX773729.1|United Kingdom|United Kingdom:England|2021-07-11
+OV184990.1|United Kingdom|United Kingdom:England|2021-11-20
+OY963541.1|United Kingdom|United Kingdom:England|2021-11-29
+OV235471.1|United Kingdom|United Kingdom:England|2021-11-23
+OX641806.1|United Kingdom|United Kingdom:England|2021-06-11
+OP047027.2|USA|USA|2022-06-11
+OW582882.1|Denmark|Denmark:Midtjylland|2021-11-22
+OQ767398.1|USA|USA: Nebraska|2022-07-15
+OX152539.1|Denmark|Denmark:Nordjylland|2022-03-17
+OW412994.1|Denmark|Denmark:Sjaelland|2021-11-01
+OR022364.1|USA|USA|2022-12-21
+OY322815.2|United Kingdom|United Kingdom:England|2021-08-17
+OX213975.1|Denmark|Denmark:Hovedstaden|2022-06-08
+OW868663.1|Germany|Germany:Europe/Germany/Lower Saxony|2022-02-11
+OW047210.1|United Kingdom|United Kingdom:Scotland|2022-02-14
+OW369916.1|United Kingdom|United Kingdom:England|2022-03-18
+OX978180.1|United Kingdom|United Kingdom:England|2022-03-17
+OM236223.1|USA|USA: Michigan|2021-12-27
+OY396900.1|United Kingdom|United Kingdom:Scotland|2022-05-31
+OY219751.1|Germany|Germany:Europe/Germany/Hamburg|2022-08-05
+OM431417.1|USA|USA: New Mexico|2022-01-12
+OU771697.1|United Kingdom|United Kingdom:England|2021-09-23
+OX835393.1|United Kingdom|United Kingdom:England|2020
+OW137143.1|United Kingdom|United Kingdom:England|2022-02-24
+OX600940.1|United Kingdom|United Kingdom:England|2020-11-06
+OW358579.1|United Kingdom|United Kingdom:England|2022-03-21
+OX263933.1|United Kingdom|United Kingdom:England|2022-07-19
+ON799671.1|USA|USA: Massachusetts|2022-06-01
+OY946638.1|United Kingdom|United Kingdom:England|2021-12-16
+OX530378.1|United Kingdom|United Kingdom:England|2021-11-01
+OU598809.1|United Kingdom|United Kingdom:England|2021-08-21
+OW572928.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2022-03-04
+OY537291.1|United Kingdom|United Kingdom:Wales|2021-09-01
+OV017407.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2021-10-11
+OP069234.1|USA|USA: Virginia|2022-07-06
+OZ245151.1|United Kingdom|United Kingdom:Scotland|2025-02-21
+OU770033.1|United Kingdom|United Kingdom:England|2021-09-21
+OY230459.1|Germany|Germany:Europe/Germany/North Rhine-Westphalia|2023-02-15
+OY734568.1|United Kingdom|United Kingdom:Scotland|2022-03-16
+ON541702.1|USA|USA: Maryland|2022-04-29
+OU760362.1|United Kingdom|United Kingdom:England|2021-09-18
+OX894078.1|United Kingdom|United Kingdom:England|2022-03-25
+OY071143.1|Germany|Germany:Europe/Germany/Saxony|2022-01-24
+OK149288.1|USA|USA: TX|2021-03-18
+OQ881888.1|USA|USA|2023-04-06
+OY928832.1|United Kingdom|United Kingdom:England|2020
+OV874824.1|United Kingdom|United Kingdom:England|2022-01-28
+OY565090.1|United Kingdom|United Kingdom:England|2021-12-14
+OY091078.1|Germany|Germany:Europe/Germany/Schleswig-Holstein|2022-07-18
+OV545421.1|United Kingdom|United Kingdom:England|2021-12-12
+OL940085.1|USA|USA: Colorado|2021-11-24
+OK555161.1|USA|USA|2021-08-11
+OY660286.1|United Kingdom|United Kingdom:England|2022-02-14

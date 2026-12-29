@@ -22,14 +22,14 @@ This uses the default `Mutminer_results` parent directory. The retained FASTA fr
 
 ## Re-run the downstream analyses with the retained FASTA
 
-Both original analysis input folders were removed. The commands here use the retained `filtered_proteins.fasta` instead. I checked that the protein sequences and missense fields in every retained TSV row match the corresponding records in that FASTA. The metadata file used in both original analyses was `../../just_id_geoloc.txt`, relative to the repository root. Supply your own metadata path if running elsewhere.
+Both original analysis input folders were removed. The commands here use the retained `filtered_proteins.fasta` instead. I checked that the protein sequences and missense fields in every retained TSV row match the corresponding records in that FASTA. The original analyses used the full metadata file. The commands below use the bundled subset, [2000_rdm_geotemp.txt](../2000_rdm_geotemp.txt). The substrate rerun with this subset reproduced all 65 retained files byte for byte.
 
 ### Mpro only
 
 ```powershell
 python -B ./filtered_proteins_analysis.py `
   --seq_file ./Mutminer_results/Mutminer_run_ex_20261229_113427_625514/filtered_proteins.fasta `
-  --metadata_file ../../just_id_geoloc.txt `
+  --metadata_file "./2000_rdm_geotemp.txt" `
   --output_dir ./Mutminer_results
 ```
 
@@ -40,7 +40,7 @@ This reproduces the Mpro-only analysis mode with the current script. It writes a
 ```powershell
 python -B ./filtered_proteins_analysis.py `
   --seq_file ./Mutminer_results/Mutminer_run_ex_20261229_113427_625514/filtered_proteins.fasta `
-  --metadata_file ../../just_id_geoloc.txt `
+  --metadata_file "./2000_rdm_geotemp.txt" `
   --site_of_interest nsp5_nsp6 `
   --output_dir ./Mutminer_results
 ```

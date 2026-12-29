@@ -93,12 +93,12 @@ example_accession|USA|Kansas|2021-05-04
 
 ### Run a substrate example
 
-From the repository directory in PowerShell, replace the FASTA and metadata paths below with your files.
+From the repository directory in PowerShell, use the retained MutMiner FASTA and [2000_rdm_geotemp.txt](2000_rdm_geotemp.txt). The metadata file contains 1,773 exact matches to the 2,001 accessions in the example input FASTA.
 
 ```powershell
 .\.venv\Scripts\python.exe .\filtered_proteins_analysis.py `
-  --seq_file ".\Mutminer_results\run_YYYYMMDD_HHMMSS_ffffff\filtered_proteins.fasta" `
-  --metadata_file ".\inputs\geotemporal_metadata.txt" `
+  --seq_file ".\Mutminer_results\Mutminer_run_ex_20261229_113427_625514\filtered_proteins.fasta" `
+  --metadata_file ".\2000_rdm_geotemp.txt" `
   --site_of_interest nsp5_nsp6 `
   --output_dir ".\Mutminer_results"
 ```
