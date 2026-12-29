@@ -52,6 +52,12 @@ On the first run, MutMiner creates `example_2000_rdm_seqs.fasta.fai` beside the 
 
 The current version accepts `--mut_sets` and `--co_mut_ref` but does not use them in the active analysis. Omit them.
 
+## Include synonymous changes
+
+Add `--reference_nt_fasta ".\inputs\reference_cds.fasta"` to the run command to annotate synonymous changes in `filtered_proteins.fasta`. Supply one coding DNA sequence per region, in the same order as the protein FASTA and coordinates. Each coding sequence must contain one unambiguous codon per amino acid and translate to its matching reference protein. Include a terminal stop codon only if the corresponding protein record ends in `*`.
+
+The FASTA header adds `syn_count` and `syn_mutations` to each region. For example, `A1A(GCT>GCC)` indicates a codon change at amino acid position 1 that leaves alanine unchanged. Ambiguous observed codons are skipped. When resuming, use the same reference inputs and synonymous annotation setting as the original run.
+
 ## Read the outputs
 
 | File | Contents |
@@ -69,3 +75,38 @@ The current version accepts `--mut_sets` and `--co_mut_ref` but does not use the
 Review the error log and compare the output record count with the input count. This version unconditionally removes the last slot of the final batch. If the input count is an exact multiple of the batch size, the last input record can be dropped. Choose a batch size that does not evenly divide the number of records.
 
 Resuming appends sequence records and logged errors, but the summary counters start fresh. The rewritten summary TSVs therefore cover the resumed batches only. Run from batch 0 when you need aggregate counts for the entire input.
+
+## Analyze filtered proteins
+
+Use `filtered_proteins_analysis.py` after MutMiner to join the translated records to collection metadata and export one TSV per Mpro substitution profile. Keep `protein_info.py` beside the analysis script. This step uses Python's standard library and the local helper module.
+
+### Prepare the inputs
+
+1. Run MutMiner and locate `filtered_proteins.fasta` in its timestamped run folder. For a substrate analysis, use a MutMiner run whose reference and coordinates included that substrate.
+2. Prepare a headerless UTF-8 metadata file. Put one record per line in the format `accession|general location|specific location|date`. The accession must match the ID in the MutMiner FASTA header. A leading `>` is accepted. The script copies the date and location values into the TSV.
+
+For example, a metadata row can look like this:
+
+```text
+example_accession|USA|Kansas|2021-05-04
+```
+
+### Run a substrate example
+
+From the repository directory in PowerShell, replace the FASTA and metadata paths below with your files.
+
+```powershell
+.\.venv\Scripts\python.exe .\filtered_proteins_analysis.py `
+  --seq_file ".\Mutminer_results\run_YYYYMMDD_HHMMSS_ffffff\filtered_proteins.fasta" `
+  --metadata_file ".\inputs\geotemporal_metadata.txt" `
+  --site_of_interest nsp5_nsp6 `
+  --output_dir ".\Mutminer_results"
+```
+
+`--site_of_interest nsp5_nsp6` adds that cleavage site's fields alongside the Mpro fields. Omit the option for an Mpro-only analysis. With `--output_dir ".\Mutminer_results"`, the script creates a fresh `analysis_YYYYMMDD_HHMMSS_ffffff` subfolder there. Omitting `--output_dir` puts the timestamped folder under `analysis` beside the input FASTA.
+
+### Read and check the results
+
+- Each TSV represents one Mpro substitution profile. For example, `none.tsv` contains records with no reported Mpro substitutions. The `ref_prot_*` columns describe Mpro and the `related_prot_*` columns describe the requested substrate.
+- Synonymous counts and mutation lists are in separate columns. If the input FASTA was produced without synonymous annotations, those columns are blank.
+- `analysis_summary.txt` reports how many records were read, skipped, and written. The analysis skips malformed records, records missing the required region or metadata, records flagged `bad` for Mpro, and records with more than seven reported substitutions in any region. A requested substrate flagged `bad` is retained with its quality flag and counted separately.

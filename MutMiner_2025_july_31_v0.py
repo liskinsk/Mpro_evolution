@@ -22,6 +22,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="Extract and analyze Mpro protein sequences with multiprocessing.")
     parser.add_argument("--input_fasta", required=True, help="Path to genome .fasta (requires .fai)")
     parser.add_argument("--reference_fasta", required=True, help="Path to reference Mpro protein sequence (FASTA)")
+    parser.add_argument("--reference_nt_fasta", help="Optional reference coding DNA FASTA for synonymous calls in filtered_proteins.fasta")
     parser.add_argument("--output_dir", default="Mutminer_results", help="Parent directory for a fresh run, or existing run directory when resuming (default parent: Mutminer_results)")
     parser.add_argument('--coordinates', required=True, help='')
     parser.add_argument("--batch_size", type=int, default=100000, help="Number of sequences per batch (default=100000)")
@@ -132,7 +133,20 @@ def find_nulc_substiutions(seq_instance):
 
 
 
-def write_outputs(list_of_seq_instance, out_fasta):
+def synonymous_mutations(observed_nt, observed_aa, reference_nt, reference_aa):
+    mutations = []
+    observed_nt = observed_nt.upper()
+    for index, (observed, reference) in enumerate(zip(observed_aa, reference_aa)):
+        start = index * 3
+        codon = observed_nt[start:start + 3]
+        ref_codon = reference_nt[start:start + 3]
+        if (observed == reference and len(codon) == 3
+                and codon != ref_codon and set(codon) <= set("ACGT")):
+            mutations.append(f"{reference}{index + 1}{reference}({ref_codon}>{codon})")
+    return mutations
+
+
+def write_outputs(list_of_seq_instance, out_fasta, reference_cds=None):
     
         with open(out_fasta, "a") as fasta_out:
             for seq_instance in list_of_seq_instance:
@@ -153,6 +167,10 @@ def write_outputs(list_of_seq_instance, out_fasta):
                     else:
                         key = "(none)"
                     fasta_out.write(f"{results[0][x]}|subs={n}|mutations={key}|flag={is_flagged[x]}|")
+                    if reference_cds is not None:
+                        ref_nt, ref_aa = reference_cds[x]
+                        syn = synonymous_mutations(seq_instance.parced_nucl_seq[x], protein, ref_nt, ref_aa)
+                        fasta_out.write(f"syn_count={len(syn)}|syn_mutations={','.join(syn) or '(none)'}|")
                     
                 fasta_out.write('!!')
                 for x in range(len(results[1])):
@@ -223,6 +241,20 @@ def parse_coordinates_file(path):
 
 
 
+def load_reference_cds(path, reference_proteins, region_names):
+    records = list(SeqIO.parse(path, "fasta"))
+    if len(records) != len(reference_proteins) or len(records) != len(region_names):
+        raise ValueError("Reference coding DNA, protein FASTA, and coordinates must have the same number of regions.")
+    reference_cds = []
+    for record, protein, name in zip(records, reference_proteins, region_names):
+        nt = str(record.seq).upper()
+        protein = protein.upper()
+        if len(nt) != 3 * len(protein) or set(nt) - set("ACGT") or str(Seq(nt).translate()) != protein:
+            raise ValueError(f"Reference coding DNA for {name} must contain one unambiguous codon per amino acid and translate to its reference protein.")
+        reference_cds.append((nt, protein))
+    return reference_cds
+
+
 def main():
     start_time_setup = time.perf_counter() 
     args = parse_args()
@@ -244,6 +276,9 @@ def main():
     extention_width= args.search_width 
     coord = parse_coordinates_file(args.coordinates)
     names = coord[0]
+    reference_cds = None
+    if args.reference_nt_fasta is not None:
+        reference_cds = load_reference_cds(args.reference_nt_fasta, ref_seq_list, names)
     start_pos = coord[1]
     end_pos = coord[2] #need to come from file and be a list
     
@@ -343,7 +378,7 @@ def main():
         processing_time.append(e_time_process)
         start_time_write = time.perf_counter()
         
-        write_outputs(seq_instance_list, fasta_out)
+        write_outputs(seq_instance_list, fasta_out, reference_cds)
         write_error_log(errors, log_out)
         
         stop_time_write = time.perf_counter()
