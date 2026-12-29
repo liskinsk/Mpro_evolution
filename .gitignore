@@ -1,0 +1,5 @@
+/AGENTS.md
+/results/
+*.fai
+/.venv/
+__pycache__/
